@@ -1,0 +1,36 @@
+{
+  "checkedAt": "2026-12-26",
+  "reason": "Scheduled refresh stopped on changed terms; reviewed current public terms and value pages.",
+  "termsReview": {
+    "vvx": "Public crawling explicitly permitted subject to robots and reasonable limits; no blanket republication license. Numeric references attributed.",
+    "bloxfruitsvalues.gg": "No explicit prohibition of public numeric reads found; account automation rules prohibit automated posting. Numeric reads only.",
+    "cosmic": "Migrated to Gameful; current sections 12.3–12.4 restrict systematic value-list reuse. Disabled before value collection."
+  },
+  "king": {
+    "publicRows": 72,
+    "previousMinimumRows": 140,
+    "minimumRows": 65,
+    "minimumPrices": 60,
+    "review": "Current public payload has 72 priced rows from the same pinned list. Rechecked all row names and list IDs before changing threshold. Existing IDs absent from this payload now have no price. No inferred mapping for Depth King Tail versus existing Depth King’s Tail.",
+    "unitEvidence": "Value = Fins"
+  },
+  "ctd": {
+    "publicRows": 92,
+    "review": "Two Chocolate TV Man rows share a normalized name; neither is in the published local catalog. Both are explicitly excluded. Other duplicate names still fail validation. Prior gem unit evidence is absent, so unit is unverified."
+  },
+  "currentQuotes": {
+    "blox-fruits": 135,
+    "cameraman-td": 44,
+    "king-legacy": 67
+  },
+  "frontendFixes": [
+    "Blox Fruits quotes now expire after seven days from oldest known publication or observation.",
+    "Expired range prices no longer display as current numeric quotes.",
+    "Comparison and disputed-reference labels remain distinct."
+  ],
+  "verification": {
+    "pythonTests": 41,
+    "existingNodeTests": 19,
+    "updatedCatalogTests": 4
+  }
+}

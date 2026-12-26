@@ -1,8 +1,8 @@
 {
   "cameraman-td": {
     "termsUrl": "https://www.vaultedvaluesx.com/terms-of-service",
-    "reviewedTermsHash": "eb169843fe7fe6a48510d20d575c8a44b99655a2377dedf1d2e0ac2df5ce92af",
-    "reviewedAt": "2026-11-14",
+    "reviewedTermsHash": "af07b97263889f14b39f1ae98bb7b13ad628e4ddb1320120566f09d401fd85e5",
+    "reviewedAt": "2026-12-26",
     "maximumAgeDays": 7,
     "parser": "vvx-public",
     "reviewResult": "Public value-list, robots and terms checked; numeric facts only. No claim of republication permission. Public approved media is handled separately from numeric collection.",
@@ -13,10 +13,9 @@
     "listId": "0d2a00fc-86ef-898e-a0fc-c047bc5daf93",
     "minimumCatalogItems": 50,
     "minimumPrices": 30,
-    "valueUnit": "자료 표기 젬",
-    "unitVerified": true,
-    "unitEvidenceLabel": "1 value-1 gem btw",
-    "unitNote": "원문에 젬 단위로 표기된 참고값이며 실제 거래 체결가가 아닙니다.",
+    "valueUnit": "목록 참고가치",
+    "unitVerified": false,
+    "unitNote": "현재 원문에 단위 설명이 없어 젬·Robux·현금으로 환산하지 않습니다. 같은 목록의 숫자만 비교합니다.",
     "itemNames": {
       "large-prototype-titan": "large prototype titan",
       "videotaper-titan": "videotaper titan",
@@ -70,12 +69,17 @@
       "speakerman": "Speakerman",
       "camera-helicopter": "Camera Helicopter",
       "popcorn-cameraman": "Popcorn Cameraman"
-    }
+    },
+    "termsStart": "These terms govern your use of Vaulted Values X (VVX)",
+    "termsEnd": "Changes remain subject to any notice, consent and other requirements of applicable law.",
+    "ignoredAmbiguousNames": [
+      "Chocolate Tv Man"
+    ]
   },
   "king-legacy": {
     "termsUrl": "https://www.vaultedvaluesx.com/terms-of-service",
-    "reviewedTermsHash": "eb169843fe7fe6a48510d20d575c8a44b99655a2377dedf1d2e0ac2df5ce92af",
-    "reviewedAt": "2026-11-14",
+    "reviewedTermsHash": "af07b97263889f14b39f1ae98bb7b13ad628e4ddb1320120566f09d401fd85e5",
+    "reviewedAt": "2026-12-26",
     "maximumAgeDays": 7,
     "parser": "vvx-public",
     "reviewResult": "Public value-list, robots and terms checked; numeric facts only. No claim of republication permission. Public approved media is handled separately from numeric collection.",
@@ -84,11 +88,14 @@
     "url": "https://king-legacy.vaultedvaluesx.com/value-list",
     "robotsUrl": "https://king-legacy.vaultedvaluesx.com/robots.txt",
     "listId": "e5c8296d-b9e6-4236-b56d-2d8dfb546931",
-    "minimumCatalogItems": 140,
-    "minimumPrices": 100,
-    "valueUnit": "목록 참고가치",
-    "unitVerified": false,
-    "unitNote": "원문이 단위를 명시하지 않아 Fins·Robux·현금으로 환산하지 않습니다. 같은 목록의 숫자만 비교합니다.",
-    "itemNames": {}
+    "minimumCatalogItems": 65,
+    "minimumPrices": 60,
+    "valueUnit": "Fins",
+    "unitVerified": true,
+    "unitNote": "현재 원문의 Value = Fins 표기를 확인한 참고값이며 실제 거래 체결가가 아닙니다.",
+    "itemNames": {},
+    "termsStart": "These terms govern your use of Vaulted Values X (VVX)",
+    "termsEnd": "Changes remain subject to any notice, consent and other requirements of applicable law.",
+    "unitEvidenceText": "Value = Fins"
   }
 }

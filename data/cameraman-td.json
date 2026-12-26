@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-16",
-  "valueUnit": "자료 표기 젬",
+  "updated": "2026-12-26",
+  "valueUnit": "목록 참고가치",
   "demandMax": 10,
   "rarities": [
     "Exclusive",
@@ -26,7 +26,7 @@
       "name": "TV Spider",
       "category": "유닛",
       "rarity": "Exclusive",
-      "value": 14000,
+      "value": 10000,
       "trend": "stable",
       "image": "images/cameraman-td/spider-tv.webp",
       "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
@@ -37,11 +37,11 @@
           "id": "vvx-ctd",
           "name": "VVX 공개 가치표",
           "url": "https://cameraman-td.vaultedvaluesx.com/value-list",
-          "value": 14000,
-          "unit": "자료 표기 젬",
-          "unitVerified": true,
+          "value": 10000,
+          "unit": "목록 참고가치",
+          "unitVerified": false,
           "publishedAt": null,
-          "observedAt": "2026-11-16T15:51:39+09:00"
+          "observedAt": "2026-12-26T16:05:51+09:00"
         }
       ],
       "aliases": [
@@ -49,15 +49,15 @@
       ],
       "rarityStatus": "catalog",
       "rosterObservedAt": "2026-11-14T19:51:07+09:00",
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
-      "priceValidUntil": "2026-11-23T15:51:39+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
+      "priceValidUntil": "2027-01-02T16:05:51+09:00"
     },
     {
       "id": "engineer-cameraman",
       "name": "Engineer Cameraman",
       "category": "유닛",
       "rarity": "Exclusive",
-      "value": 6500,
+      "value": 7000,
       "trend": "stable",
       "image": "images/cameraman-td/engineer-cameraman.webp",
       "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
@@ -68,11 +68,11 @@
           "id": "vvx-ctd",
           "name": "VVX 공개 가치표",
           "url": "https://cameraman-td.vaultedvaluesx.com/value-list",
-          "value": 6500,
-          "unit": "자료 표기 젬",
-          "unitVerified": true,
+          "value": 7000,
+          "unit": "목록 참고가치",
+          "unitVerified": false,
           "publishedAt": null,
-          "observedAt": "2026-11-16T15:51:39+09:00"
+          "observedAt": "2026-12-26T16:05:51+09:00"
         }
       ],
       "aliases": [],
@@ -88,15 +88,15 @@
           "observedAt": "2026-11-14T15:46:32+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
-      "priceValidUntil": "2026-11-23T15:51:39+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
+      "priceValidUntil": "2027-01-02T16:05:51+09:00"
     },
     {
       "id": "chaos-cameraman",
       "name": "Chaos Cameraman",
       "category": "유닛",
       "rarity": "Mythic",
-      "value": 6750,
+      "value": 6000,
       "trend": "stable",
       "image": "images/cameraman-td/chaos-cameraman.webp",
       "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
@@ -107,11 +107,11 @@
           "id": "vvx-ctd",
           "name": "VVX 공개 가치표",
           "url": "https://cameraman-td.vaultedvaluesx.com/value-list",
-          "value": 6750,
-          "unit": "자료 표기 젬",
-          "unitVerified": true,
+          "value": 6000,
+          "unit": "목록 참고가치",
+          "unitVerified": false,
           "publishedAt": null,
-          "observedAt": "2026-11-16T15:51:39+09:00"
+          "observedAt": "2026-12-26T16:05:51+09:00"
         }
       ],
       "aliases": [
@@ -129,15 +129,15 @@
           "observedAt": "2026-11-14T15:46:32+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
-      "priceValidUntil": "2026-11-23T15:51:39+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
+      "priceValidUntil": "2027-01-02T16:05:51+09:00"
     },
     {
       "id": "upgraded-titan-cameraman",
       "name": "Upgraded Titan Cameraman",
       "category": "유닛",
       "rarity": "Godly",
-      "value": 3000,
+      "value": 1850,
       "trend": "stable",
       "image": "images/cameraman-td/upgraded-titan-cameraman.webp",
       "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
@@ -148,11 +148,11 @@
           "id": "vvx-ctd",
           "name": "VVX 공개 가치표",
           "url": "https://cameraman-td.vaultedvaluesx.com/value-list",
-          "value": 3000,
-          "unit": "자료 표기 젬",
-          "unitVerified": true,
+          "value": 1850,
+          "unit": "목록 참고가치",
+          "unitVerified": false,
           "publishedAt": null,
-          "observedAt": "2026-11-16T15:51:39+09:00"
+          "observedAt": "2026-12-26T16:05:51+09:00"
         }
       ],
       "aliases": [
@@ -170,32 +170,21 @@
           "observedAt": "2026-11-14T15:46:32+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
-      "priceValidUntil": "2026-11-23T15:51:39+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
+      "priceValidUntil": "2027-01-02T16:05:51+09:00"
     },
     {
       "id": "premium-pass",
       "name": "Premium Pass",
       "category": "게임패스",
       "rarity": "NotApplicable",
-      "value": 1900,
+      "value": null,
       "trend": "stable",
       "image": "images/cameraman-td/premium-pass.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "valueStatus": "single",
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
-      "priceQuotes": [
-        {
-          "id": "vvx-ctd",
-          "name": "VVX 공개 가치표",
-          "url": "https://cameraman-td.vaultedvaluesx.com/value-list",
-          "value": 1900,
-          "unit": "자료 표기 젬",
-          "unitVerified": true,
-          "publishedAt": null,
-          "observedAt": "2026-11-16T15:51:39+09:00"
-        }
-      ],
+      "priceQuotes": [],
       "historicalQuotes": [
         {
           "id": "vvx-ctd",
@@ -206,15 +195,15 @@
           "observedAt": "2026-11-14T15:46:32+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
-      "priceValidUntil": "2026-11-23T15:51:39+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "executioner-tv-man",
       "name": "Executioner TV Man",
       "category": "유닛",
       "rarity": "Exclusive",
-      "value": 2000,
+      "value": 4250,
       "trend": "stable",
       "image": "images/cameraman-td/executioner-tv-man.webp",
       "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
@@ -225,11 +214,11 @@
           "id": "vvx-ctd",
           "name": "VVX 공개 가치표",
           "url": "https://cameraman-td.vaultedvaluesx.com/value-list",
-          "value": 2000,
-          "unit": "자료 표기 젬",
-          "unitVerified": true,
+          "value": 4250,
+          "unit": "목록 참고가치",
+          "unitVerified": false,
           "publishedAt": null,
-          "observedAt": "2026-11-16T15:51:39+09:00"
+          "observedAt": "2026-12-26T16:05:51+09:00"
         }
       ],
       "aliases": [
@@ -247,32 +236,21 @@
           "observedAt": "2026-11-14T15:46:32+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
-      "priceValidUntil": "2026-11-23T15:51:39+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
+      "priceValidUntil": "2027-01-02T16:05:51+09:00"
     },
     {
       "id": "x2-candy",
       "name": "x2 candy",
       "category": "게임패스",
       "rarity": "NotApplicable",
-      "value": 2350,
+      "value": null,
       "trend": "stable",
       "image": "images/cameraman-td/x2-candy.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "valueStatus": "single",
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
-      "priceQuotes": [
-        {
-          "id": "vvx-ctd",
-          "name": "VVX 공개 가치표",
-          "url": "https://cameraman-td.vaultedvaluesx.com/value-list",
-          "value": 2350,
-          "unit": "자료 표기 젬",
-          "unitVerified": true,
-          "publishedAt": null,
-          "observedAt": "2026-11-16T15:51:39+09:00"
-        }
-      ],
+      "priceQuotes": [],
       "historicalQuotes": [
         {
           "id": "vvx-ctd",
@@ -283,15 +261,15 @@
           "observedAt": "2026-11-14T15:46:32+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
-      "priceValidUntil": "2026-11-23T15:51:39+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "2x-lucky",
       "name": "2x Lucky",
       "category": "게임패스",
       "rarity": "NotApplicable",
-      "value": 1800,
+      "value": 1250,
       "trend": "stable",
       "image": "images/cameraman-td/2x-lucky.webp",
       "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
@@ -302,11 +280,11 @@
           "id": "vvx-ctd",
           "name": "VVX 공개 가치표",
           "url": "https://cameraman-td.vaultedvaluesx.com/value-list",
-          "value": 1800,
-          "unit": "자료 표기 젬",
-          "unitVerified": true,
+          "value": 1250,
+          "unit": "목록 참고가치",
+          "unitVerified": false,
           "publishedAt": null,
-          "observedAt": "2026-11-16T15:51:39+09:00"
+          "observedAt": "2026-12-26T16:05:51+09:00"
         }
       ],
       "historicalQuotes": [
@@ -319,15 +297,15 @@
           "observedAt": "2026-11-14T15:46:32+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
-      "priceValidUntil": "2026-11-23T15:51:39+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
+      "priceValidUntil": "2027-01-02T16:05:51+09:00"
     },
     {
       "id": "2x-money",
       "name": "2x Money",
       "category": "게임패스",
       "rarity": "NotApplicable",
-      "value": 2200,
+      "value": 1500,
       "trend": "stable",
       "image": "images/cameraman-td/2x-money.webp",
       "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
@@ -338,11 +316,11 @@
           "id": "vvx-ctd",
           "name": "VVX 공개 가치표",
           "url": "https://cameraman-td.vaultedvaluesx.com/value-list",
-          "value": 2200,
-          "unit": "자료 표기 젬",
-          "unitVerified": true,
+          "value": 1500,
+          "unit": "목록 참고가치",
+          "unitVerified": false,
           "publishedAt": null,
-          "observedAt": "2026-11-16T15:51:39+09:00"
+          "observedAt": "2026-12-26T16:05:51+09:00"
         }
       ],
       "historicalQuotes": [
@@ -355,15 +333,15 @@
           "observedAt": "2026-11-14T15:46:32+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
-      "priceValidUntil": "2026-11-23T15:51:39+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
+      "priceValidUntil": "2027-01-02T16:05:51+09:00"
     },
     {
       "id": "headless-tv-man",
       "name": "Headless TV Man",
       "category": "유닛",
       "rarity": "Unknown",
-      "value": 400,
+      "value": 365,
       "trend": "stable",
       "image": "images/cameraman-td/headless-tv-man.webp",
       "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
@@ -374,11 +352,11 @@
           "id": "vvx-ctd",
           "name": "VVX 공개 가치표",
           "url": "https://cameraman-td.vaultedvaluesx.com/value-list",
-          "value": 400,
-          "unit": "자료 표기 젬",
-          "unitVerified": true,
+          "value": 365,
+          "unit": "목록 참고가치",
+          "unitVerified": false,
           "publishedAt": null,
-          "observedAt": "2026-11-16T15:51:39+09:00"
+          "observedAt": "2026-12-26T16:05:51+09:00"
         }
       ],
       "rosterObservedAt": "2026-11-14T19:51:07+09:00",
@@ -400,15 +378,15 @@
           "observedAt": "2026-11-14T15:46:32+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
-      "priceValidUntil": "2026-11-23T15:51:39+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
+      "priceValidUntil": "2027-01-02T16:05:51+09:00"
     },
     {
       "id": "large-scientist-cameraman",
       "name": "Large Scientist Cameraman",
       "category": "유닛",
       "rarity": "Exclusive",
-      "value": 350,
+      "value": 250,
       "trend": "stable",
       "image": "images/cameraman-td/large-scientist-cameraman.webp",
       "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
@@ -419,11 +397,11 @@
           "id": "vvx-ctd",
           "name": "VVX 공개 가치표",
           "url": "https://cameraman-td.vaultedvaluesx.com/value-list",
-          "value": 350,
-          "unit": "자료 표기 젬",
-          "unitVerified": true,
+          "value": 250,
+          "unit": "목록 참고가치",
+          "unitVerified": false,
           "publishedAt": null,
-          "observedAt": "2026-11-16T15:51:39+09:00"
+          "observedAt": "2026-12-26T16:05:51+09:00"
         }
       ],
       "aliases": [],
@@ -439,15 +417,15 @@
           "observedAt": "2026-11-14T15:46:32+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
-      "priceValidUntil": "2026-11-23T15:51:39+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
+      "priceValidUntil": "2027-01-02T16:05:51+09:00"
     },
     {
       "id": "tv-woman",
       "name": "TV Woman",
       "category": "유닛",
       "rarity": "Mythic",
-      "value": 150,
+      "value": 105,
       "trend": "stable",
       "image": "images/cameraman-td/tv-woman.webp",
       "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
@@ -458,11 +436,11 @@
           "id": "vvx-ctd",
           "name": "VVX 공개 가치표",
           "url": "https://cameraman-td.vaultedvaluesx.com/value-list",
-          "value": 150,
-          "unit": "자료 표기 젬",
-          "unitVerified": true,
+          "value": 105,
+          "unit": "목록 참고가치",
+          "unitVerified": false,
           "publishedAt": null,
-          "observedAt": "2026-11-16T15:51:39+09:00"
+          "observedAt": "2026-12-26T16:05:51+09:00"
         }
       ],
       "aliases": [
@@ -480,15 +458,15 @@
           "observedAt": "2026-11-14T15:46:32+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
-      "priceValidUntil": "2026-11-23T15:51:39+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
+      "priceValidUntil": "2027-01-02T16:05:51+09:00"
     },
     {
       "id": "cinemaman-titan",
       "name": "Titan Cinemaman",
       "category": "유닛",
       "rarity": "Mythic",
-      "value": 230,
+      "value": 140,
       "trend": "stable",
       "image": "images/cameraman-td/cinemaman-titan.webp",
       "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
@@ -499,11 +477,11 @@
           "id": "vvx-ctd",
           "name": "VVX 공개 가치표",
           "url": "https://cameraman-td.vaultedvaluesx.com/value-list",
-          "value": 230,
-          "unit": "자료 표기 젬",
-          "unitVerified": true,
+          "value": 140,
+          "unit": "목록 참고가치",
+          "unitVerified": false,
           "publishedAt": null,
-          "observedAt": "2026-11-16T15:51:39+09:00"
+          "observedAt": "2026-12-26T16:05:51+09:00"
         }
       ],
       "aliases": [
@@ -521,15 +499,15 @@
           "observedAt": "2026-11-14T15:46:32+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
-      "priceValidUntil": "2026-11-23T15:51:39+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
+      "priceValidUntil": "2027-01-02T16:05:51+09:00"
     },
     {
       "id": "2x-speed",
       "name": "2X speed",
       "category": "게임패스",
       "rarity": "NotApplicable",
-      "value": 1050,
+      "value": 625,
       "trend": "stable",
       "image": "images/cameraman-td/2x-speed.webp",
       "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
@@ -540,11 +518,11 @@
           "id": "vvx-ctd",
           "name": "VVX 공개 가치표",
           "url": "https://cameraman-td.vaultedvaluesx.com/value-list",
-          "value": 1050,
-          "unit": "자료 표기 젬",
-          "unitVerified": true,
+          "value": 625,
+          "unit": "목록 참고가치",
+          "unitVerified": false,
           "publishedAt": null,
-          "observedAt": "2026-11-16T15:51:39+09:00"
+          "observedAt": "2026-12-26T16:05:51+09:00"
         }
       ],
       "historicalQuotes": [
@@ -557,15 +535,15 @@
           "observedAt": "2026-11-14T15:46:32+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
-      "priceValidUntil": "2026-11-23T15:51:39+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
+      "priceValidUntil": "2027-01-02T16:05:51+09:00"
     },
     {
       "id": "jetpack-cameraman",
       "name": "Jetpack Cameraman",
       "category": "유닛",
       "rarity": "Exclusive",
-      "value": 350,
+      "value": 235,
       "trend": "stable",
       "image": "images/cameraman-td/jetpack-cameraman.webp",
       "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
@@ -576,11 +554,11 @@
           "id": "vvx-ctd",
           "name": "VVX 공개 가치표",
           "url": "https://cameraman-td.vaultedvaluesx.com/value-list",
-          "value": 350,
-          "unit": "자료 표기 젬",
-          "unitVerified": true,
+          "value": 235,
+          "unit": "목록 참고가치",
+          "unitVerified": false,
           "publishedAt": null,
-          "observedAt": "2026-11-16T15:51:39+09:00"
+          "observedAt": "2026-12-26T16:05:51+09:00"
         }
       ],
       "aliases": [],
@@ -596,15 +574,15 @@
           "observedAt": "2026-11-14T15:46:32+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
-      "priceValidUntil": "2026-11-23T15:51:39+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
+      "priceValidUntil": "2027-01-02T16:05:51+09:00"
     },
     {
       "id": "large-prototype-titan",
       "name": "Upgraded Brute Prototype",
       "category": "유닛",
       "rarity": "Mythic",
-      "value": 180,
+      "value": 145,
       "trend": "stable",
       "image": "images/cameraman-td/large-prototype-titan.webp",
       "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
@@ -615,11 +593,11 @@
           "id": "vvx-ctd",
           "name": "VVX 공개 가치표",
           "url": "https://cameraman-td.vaultedvaluesx.com/value-list",
-          "value": 180,
-          "unit": "자료 표기 젬",
-          "unitVerified": true,
+          "value": 145,
+          "unit": "목록 참고가치",
+          "unitVerified": false,
           "publishedAt": null,
-          "observedAt": "2026-11-16T15:51:39+09:00"
+          "observedAt": "2026-12-26T16:05:51+09:00"
         }
       ],
       "aliases": [
@@ -637,15 +615,15 @@
           "observedAt": "2026-11-14T15:46:32+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
-      "priceValidUntil": "2026-11-23T15:51:39+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
+      "priceValidUntil": "2027-01-02T16:05:51+09:00"
     },
     {
       "id": "glitch-plungerman",
       "name": "Glitch Cameraman",
       "category": "유닛",
       "rarity": "Mythic",
-      "value": 150,
+      "value": 120,
       "trend": "stable",
       "image": "images/cameraman-td/glitch-plungerman.webp",
       "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
@@ -656,11 +634,11 @@
           "id": "vvx-ctd",
           "name": "VVX 공개 가치표",
           "url": "https://cameraman-td.vaultedvaluesx.com/value-list",
-          "value": 150,
-          "unit": "자료 표기 젬",
-          "unitVerified": true,
+          "value": 120,
+          "unit": "목록 참고가치",
+          "unitVerified": false,
           "publishedAt": null,
-          "observedAt": "2026-11-16T15:51:39+09:00"
+          "observedAt": "2026-12-26T16:05:51+09:00"
         }
       ],
       "aliases": [
@@ -678,15 +656,15 @@
           "observedAt": "2026-11-14T15:46:32+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
-      "priceValidUntil": "2026-11-23T15:51:39+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
+      "priceValidUntil": "2027-01-02T16:05:51+09:00"
     },
     {
       "id": "videotaper-titan",
       "name": "Upgraded Videotapper Prototype",
       "category": "유닛",
       "rarity": "Mythic",
-      "value": 120,
+      "value": 95,
       "trend": "stable",
       "image": "images/cameraman-td/videotaper-titan.webp",
       "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
@@ -697,11 +675,11 @@
           "id": "vvx-ctd",
           "name": "VVX 공개 가치표",
           "url": "https://cameraman-td.vaultedvaluesx.com/value-list",
-          "value": 120,
-          "unit": "자료 표기 젬",
-          "unitVerified": true,
+          "value": 95,
+          "unit": "목록 참고가치",
+          "unitVerified": false,
           "publishedAt": null,
-          "observedAt": "2026-11-16T15:51:39+09:00"
+          "observedAt": "2026-12-26T16:05:51+09:00"
         }
       ],
       "aliases": [
@@ -719,15 +697,15 @@
           "observedAt": "2026-11-14T15:46:32+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
-      "priceValidUntil": "2026-11-23T15:51:39+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
+      "priceValidUntil": "2027-01-02T16:05:51+09:00"
     },
     {
       "id": "upgraded-titan-speakerman",
       "name": "Upgraded Titan Speakerman",
       "category": "유닛",
       "rarity": "Mythic",
-      "value": 60,
+      "value": 90,
       "trend": "stable",
       "image": "images/cameraman-td/upgraded-titan-speakerman.webp",
       "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
@@ -738,11 +716,11 @@
           "id": "vvx-ctd",
           "name": "VVX 공개 가치표",
           "url": "https://cameraman-td.vaultedvaluesx.com/value-list",
-          "value": 60,
-          "unit": "자료 표기 젬",
-          "unitVerified": true,
+          "value": 90,
+          "unit": "목록 참고가치",
+          "unitVerified": false,
           "publishedAt": null,
-          "observedAt": "2026-11-16T15:51:39+09:00"
+          "observedAt": "2026-12-26T16:05:51+09:00"
         }
       ],
       "aliases": [],
@@ -758,15 +736,15 @@
           "observedAt": "2026-11-14T15:46:32+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
-      "priceValidUntil": "2026-11-23T15:51:39+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
+      "priceValidUntil": "2027-01-02T16:05:51+09:00"
     },
     {
       "id": "scientist-crate",
       "name": "Scientist Crate",
       "category": "상자",
       "rarity": "NotApplicable",
-      "value": 425,
+      "value": 500,
       "trend": "stable",
       "image": "images/cameraman-td/scientist-crate.webp",
       "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
@@ -777,11 +755,11 @@
           "id": "vvx-ctd",
           "name": "VVX 공개 가치표",
           "url": "https://cameraman-td.vaultedvaluesx.com/value-list",
-          "value": 425,
-          "unit": "자료 표기 젬",
-          "unitVerified": true,
+          "value": 500,
+          "unit": "목록 참고가치",
+          "unitVerified": false,
           "publishedAt": null,
-          "observedAt": "2026-11-16T15:51:39+09:00"
+          "observedAt": "2026-12-26T16:05:51+09:00"
         }
       ],
       "historicalQuotes": [
@@ -794,15 +772,15 @@
           "observedAt": "2026-11-14T15:46:32+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
-      "priceValidUntil": "2026-11-23T15:51:39+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
+      "priceValidUntil": "2027-01-02T16:05:51+09:00"
     },
     {
       "id": "spider-crate",
       "name": "Spider Crate",
       "category": "상자",
       "rarity": "NotApplicable",
-      "value": 70,
+      "value": 45,
       "trend": "stable",
       "image": "images/cameraman-td/spider-crate.webp",
       "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
@@ -813,11 +791,11 @@
           "id": "vvx-ctd",
           "name": "VVX 공개 가치표",
           "url": "https://cameraman-td.vaultedvaluesx.com/value-list",
-          "value": 70,
-          "unit": "자료 표기 젬",
-          "unitVerified": true,
+          "value": 45,
+          "unit": "목록 참고가치",
+          "unitVerified": false,
           "publishedAt": null,
-          "observedAt": "2026-11-16T15:51:39+09:00"
+          "observedAt": "2026-12-26T16:05:51+09:00"
         }
       ],
       "historicalQuotes": [
@@ -830,15 +808,15 @@
           "observedAt": "2026-11-14T15:46:32+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
-      "priceValidUntil": "2026-11-23T15:51:39+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
+      "priceValidUntil": "2027-01-02T16:05:51+09:00"
     },
     {
       "id": "pumpkin-farmer",
       "name": "Pumpkin Farmer",
       "category": "유닛",
       "rarity": "Epic",
-      "value": 10,
+      "value": 30,
       "trend": "stable",
       "image": "images/cameraman-td/pumpkin-farmer.webp",
       "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
@@ -849,11 +827,11 @@
           "id": "vvx-ctd",
           "name": "VVX 공개 가치표",
           "url": "https://cameraman-td.vaultedvaluesx.com/value-list",
-          "value": 10,
-          "unit": "자료 표기 젬",
-          "unitVerified": true,
+          "value": 30,
+          "unit": "목록 참고가치",
+          "unitVerified": false,
           "publishedAt": null,
-          "observedAt": "2026-11-16T15:51:39+09:00"
+          "observedAt": "2026-12-26T16:05:51+09:00"
         }
       ],
       "aliases": [],
@@ -869,15 +847,15 @@
           "observedAt": "2026-11-14T15:46:32+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
-      "priceValidUntil": "2026-11-23T15:51:39+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
+      "priceValidUntil": "2027-01-02T16:05:51+09:00"
     },
     {
       "id": "scientist-cameraman",
       "name": "Scientist Cameraman",
       "category": "유닛",
       "rarity": "Exclusive",
-      "value": 115,
+      "value": 225,
       "trend": "stable",
       "image": "images/cameraman-td/scientist-cameraman.webp",
       "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
@@ -888,11 +866,11 @@
           "id": "vvx-ctd",
           "name": "VVX 공개 가치표",
           "url": "https://cameraman-td.vaultedvaluesx.com/value-list",
-          "value": 115,
-          "unit": "자료 표기 젬",
-          "unitVerified": true,
+          "value": 225,
+          "unit": "목록 참고가치",
+          "unitVerified": false,
           "publishedAt": null,
-          "observedAt": "2026-11-16T15:51:39+09:00"
+          "observedAt": "2026-12-26T16:05:51+09:00"
         }
       ],
       "aliases": [],
@@ -908,8 +886,8 @@
           "observedAt": "2026-11-14T15:46:32+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
-      "priceValidUntil": "2026-11-23T15:51:39+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
+      "priceValidUntil": "2027-01-02T16:05:51+09:00"
     },
     {
       "id": "camera-repair-drone",
@@ -928,10 +906,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://cameraman-td.vaultedvaluesx.com/value-list",
           "value": 25,
-          "unit": "자료 표기 젬",
-          "unitVerified": true,
+          "unit": "목록 참고가치",
+          "unitVerified": false,
           "publishedAt": null,
-          "observedAt": "2026-11-16T15:51:39+09:00"
+          "observedAt": "2026-12-26T16:05:51+09:00"
         }
       ],
       "aliases": [],
@@ -947,15 +925,15 @@
           "observedAt": "2026-11-14T15:46:32+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
-      "priceValidUntil": "2026-11-23T15:51:39+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
+      "priceValidUntil": "2027-01-02T16:05:51+09:00"
     },
     {
       "id": "woman-crate",
       "name": "Woman Crate",
       "category": "상자",
       "rarity": "NotApplicable",
-      "value": 7,
+      "value": 5,
       "trend": "stable",
       "image": "images/cameraman-td/woman-crate.webp",
       "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
@@ -966,11 +944,11 @@
           "id": "vvx-ctd",
           "name": "VVX 공개 가치표",
           "url": "https://cameraman-td.vaultedvaluesx.com/value-list",
-          "value": 7,
-          "unit": "자료 표기 젬",
-          "unitVerified": true,
+          "value": 5,
+          "unit": "목록 참고가치",
+          "unitVerified": false,
           "publishedAt": null,
-          "observedAt": "2026-11-16T15:51:39+09:00"
+          "observedAt": "2026-12-26T16:05:51+09:00"
         }
       ],
       "historicalQuotes": [
@@ -983,8 +961,8 @@
           "observedAt": "2026-11-14T15:46:32+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
-      "priceValidUntil": "2026-11-23T15:51:39+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
+      "priceValidUntil": "2027-01-02T16:05:51+09:00"
     },
     {
       "id": "camera-spider",
@@ -1003,10 +981,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://cameraman-td.vaultedvaluesx.com/value-list",
           "value": 15,
-          "unit": "자료 표기 젬",
-          "unitVerified": true,
+          "unit": "목록 참고가치",
+          "unitVerified": false,
           "publishedAt": null,
-          "observedAt": "2026-11-16T15:51:39+09:00"
+          "observedAt": "2026-12-26T16:05:51+09:00"
         }
       ],
       "aliases": [
@@ -1024,8 +1002,8 @@
           "observedAt": "2026-11-14T15:46:32+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
-      "priceValidUntil": "2026-11-23T15:51:39+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
+      "priceValidUntil": "2027-01-02T16:05:51+09:00"
     },
     {
       "id": "dragon-cameraman",
@@ -1044,10 +1022,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://cameraman-td.vaultedvaluesx.com/value-list",
           "value": 2,
-          "unit": "자료 표기 젬",
-          "unitVerified": true,
+          "unit": "목록 참고가치",
+          "unitVerified": false,
           "publishedAt": null,
-          "observedAt": "2026-11-16T15:51:39+09:00"
+          "observedAt": "2026-12-26T16:05:51+09:00"
         }
       ],
       "aliases": [
@@ -1065,15 +1043,15 @@
           "observedAt": "2026-11-14T15:46:32+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
-      "priceValidUntil": "2026-11-23T15:51:39+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
+      "priceValidUntil": "2027-01-02T16:05:51+09:00"
     },
     {
       "id": "halloween-crate",
       "name": "Halloween Crate",
       "category": "상자",
       "rarity": "NotApplicable",
-      "value": 15,
+      "value": 35,
       "trend": "stable",
       "image": "images/cameraman-td/halloween-crate.webp",
       "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
@@ -1084,11 +1062,11 @@
           "id": "vvx-ctd",
           "name": "VVX 공개 가치표",
           "url": "https://cameraman-td.vaultedvaluesx.com/value-list",
-          "value": 15,
-          "unit": "자료 표기 젬",
-          "unitVerified": true,
+          "value": 35,
+          "unit": "목록 참고가치",
+          "unitVerified": false,
           "publishedAt": null,
-          "observedAt": "2026-11-16T15:51:39+09:00"
+          "observedAt": "2026-12-26T16:05:51+09:00"
         }
       ],
       "historicalQuotes": [
@@ -1101,8 +1079,8 @@
           "observedAt": "2026-11-14T15:46:32+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
-      "priceValidUntil": "2026-11-23T15:51:39+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
+      "priceValidUntil": "2027-01-02T16:05:51+09:00"
     },
     {
       "id": "speakerwoman",
@@ -1121,10 +1099,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://cameraman-td.vaultedvaluesx.com/value-list",
           "value": 3,
-          "unit": "자료 표기 젬",
-          "unitVerified": true,
+          "unit": "목록 참고가치",
+          "unitVerified": false,
           "publishedAt": null,
-          "observedAt": "2026-11-16T15:51:39+09:00"
+          "observedAt": "2026-12-26T16:05:51+09:00"
         }
       ],
       "rosterObservedAt": "2026-11-14T19:51:07+09:00",
@@ -1146,8 +1124,8 @@
           "observedAt": "2026-11-14T15:46:32+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
-      "priceValidUntil": "2026-11-23T15:51:39+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
+      "priceValidUntil": "2027-01-02T16:05:51+09:00"
     },
     {
       "id": "ninja-cameraman",
@@ -1166,10 +1144,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://cameraman-td.vaultedvaluesx.com/value-list",
           "value": 2,
-          "unit": "자료 표기 젬",
-          "unitVerified": true,
+          "unit": "목록 참고가치",
+          "unitVerified": false,
           "publishedAt": null,
-          "observedAt": "2026-11-16T15:51:39+09:00"
+          "observedAt": "2026-12-26T16:05:51+09:00"
         }
       ],
       "aliases": [],
@@ -1185,8 +1163,8 @@
           "observedAt": "2026-11-14T15:46:32+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
-      "priceValidUntil": "2026-11-23T15:51:39+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
+      "priceValidUntil": "2027-01-02T16:05:51+09:00"
     },
     {
       "id": "titan-cameraman",
@@ -1205,10 +1183,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://cameraman-td.vaultedvaluesx.com/value-list",
           "value": 2,
-          "unit": "자료 표기 젬",
-          "unitVerified": true,
+          "unit": "목록 참고가치",
+          "unitVerified": false,
           "publishedAt": null,
-          "observedAt": "2026-11-16T15:51:39+09:00"
+          "observedAt": "2026-12-26T16:05:51+09:00"
         }
       ],
       "aliases": [],
@@ -1224,8 +1202,8 @@
           "observedAt": "2026-11-14T15:46:32+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
-      "priceValidUntil": "2026-11-23T15:51:39+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
+      "priceValidUntil": "2027-01-02T16:05:51+09:00"
     },
     {
       "id": "laser-cameraman-car",
@@ -1244,10 +1222,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://cameraman-td.vaultedvaluesx.com/value-list",
           "value": 2,
-          "unit": "자료 표기 젬",
-          "unitVerified": true,
+          "unit": "목록 참고가치",
+          "unitVerified": false,
           "publishedAt": null,
-          "observedAt": "2026-11-16T15:51:39+09:00"
+          "observedAt": "2026-12-26T16:05:51+09:00"
         }
       ],
       "aliases": [],
@@ -1263,8 +1241,8 @@
           "observedAt": "2026-11-14T15:46:32+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
-      "priceValidUntil": "2026-11-23T15:51:39+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
+      "priceValidUntil": "2027-01-02T16:05:51+09:00"
     },
     {
       "id": "titan-tv-man",
@@ -1283,10 +1261,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://cameraman-td.vaultedvaluesx.com/value-list",
           "value": 2,
-          "unit": "자료 표기 젬",
-          "unitVerified": true,
+          "unit": "목록 참고가치",
+          "unitVerified": false,
           "publishedAt": null,
-          "observedAt": "2026-11-16T15:51:39+09:00"
+          "observedAt": "2026-12-26T16:05:51+09:00"
         }
       ],
       "aliases": [],
@@ -1302,8 +1280,8 @@
           "observedAt": "2026-11-14T15:46:32+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
-      "priceValidUntil": "2026-11-23T15:51:39+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
+      "priceValidUntil": "2027-01-02T16:05:51+09:00"
     },
     {
       "id": "titan-speakerman",
@@ -1322,10 +1300,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://cameraman-td.vaultedvaluesx.com/value-list",
           "value": 1,
-          "unit": "자료 표기 젬",
-          "unitVerified": true,
+          "unit": "목록 참고가치",
+          "unitVerified": false,
           "publishedAt": null,
-          "observedAt": "2026-11-16T15:51:39+09:00"
+          "observedAt": "2026-12-26T16:05:51+09:00"
         }
       ],
       "aliases": [],
@@ -1341,15 +1319,15 @@
           "observedAt": "2026-11-14T15:46:32+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
-      "priceValidUntil": "2026-11-23T15:51:39+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
+      "priceValidUntil": "2027-01-02T16:05:51+09:00"
     },
     {
       "id": "hacked-cameraman",
       "name": "Hacked Cameraman",
       "category": "유닛",
       "rarity": "Exclusive",
-      "value": 1850,
+      "value": 1350,
       "valueStatus": "single",
       "trend": "stable",
       "image": "images/cameraman-td/hacked-cameraman.webp",
@@ -1361,11 +1339,11 @@
           "id": "vvx-ctd",
           "name": "VVX 공개 가치표",
           "url": "https://cameraman-td.vaultedvaluesx.com/value-list",
-          "value": 1850,
-          "unit": "자료 표기 젬",
-          "unitVerified": true,
+          "value": 1350,
+          "unit": "목록 참고가치",
+          "unitVerified": false,
           "publishedAt": null,
-          "observedAt": "2026-11-16T15:51:39+09:00"
+          "observedAt": "2026-12-26T16:05:51+09:00"
         }
       ],
       "aliases": [],
@@ -1381,15 +1359,15 @@
           "observedAt": "2026-11-14T15:46:32+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
-      "priceValidUntil": "2026-11-23T15:51:39+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
+      "priceValidUntil": "2027-01-02T16:05:51+09:00"
     },
     {
       "id": "pharaoh-cameraman",
       "name": "Pharaoh Cameraman",
       "category": "유닛",
       "rarity": "Mythic",
-      "value": 25000,
+      "value": 13500,
       "valueStatus": "single",
       "trend": "stable",
       "image": "images/cameraman-td/pharaoh-cameraman.webp",
@@ -1401,11 +1379,11 @@
           "id": "vvx-ctd",
           "name": "VVX 공개 가치표",
           "url": "https://cameraman-td.vaultedvaluesx.com/value-list",
-          "value": 25000,
-          "unit": "자료 표기 젬",
-          "unitVerified": true,
+          "value": 13500,
+          "unit": "목록 참고가치",
+          "unitVerified": false,
           "publishedAt": null,
-          "observedAt": "2026-11-16T15:51:39+09:00"
+          "observedAt": "2026-12-26T16:05:51+09:00"
         }
       ],
       "rosterObservedAt": "2026-11-14T19:51:07+09:00",
@@ -1425,15 +1403,15 @@
           "observedAt": "2026-11-14T15:46:32+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
-      "priceValidUntil": "2026-11-23T15:51:39+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
+      "priceValidUntil": "2027-01-02T16:05:51+09:00"
     },
     {
       "id": "upgraded-titan-tv-man",
       "name": "Upgraded Titan TV Man",
       "category": "유닛",
       "rarity": "Godly",
-      "value": 4000,
+      "value": 3200,
       "valueStatus": "single",
       "trend": "stable",
       "image": "images/cameraman-td/upgraded-titan-tv-man.webp",
@@ -1445,11 +1423,11 @@
           "id": "vvx-ctd",
           "name": "VVX 공개 가치표",
           "url": "https://cameraman-td.vaultedvaluesx.com/value-list",
-          "value": 4000,
-          "unit": "자료 표기 젬",
-          "unitVerified": true,
+          "value": 3200,
+          "unit": "목록 참고가치",
+          "unitVerified": false,
           "publishedAt": null,
-          "observedAt": "2026-11-16T15:51:39+09:00"
+          "observedAt": "2026-12-26T16:05:51+09:00"
         }
       ],
       "aliases": [],
@@ -1465,15 +1443,15 @@
           "observedAt": "2026-11-14T15:46:32+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
-      "priceValidUntil": "2026-11-23T15:51:39+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
+      "priceValidUntil": "2027-01-02T16:05:51+09:00"
     },
     {
       "id": "reinforced-titan-cameraman",
       "name": "Reinforced Titan Cameraman",
       "category": "유닛",
       "rarity": "Exclusive",
-      "value": 1100,
+      "value": 800,
       "valueStatus": "single",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
@@ -1484,11 +1462,11 @@
           "id": "vvx-ctd",
           "name": "VVX 공개 가치표",
           "url": "https://cameraman-td.vaultedvaluesx.com/value-list",
-          "value": 1100,
-          "unit": "자료 표기 젬",
-          "unitVerified": true,
+          "value": 800,
+          "unit": "목록 참고가치",
+          "unitVerified": false,
           "publishedAt": null,
-          "observedAt": "2026-11-16T15:51:39+09:00"
+          "observedAt": "2026-12-26T16:05:51+09:00"
         }
       ],
       "rosterObservedAt": "2026-11-14T19:51:07+09:00",
@@ -1498,15 +1476,15 @@
       ],
       "aliases": [],
       "rarityStatus": "catalog",
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
-      "priceValidUntil": "2026-11-23T15:51:39+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
+      "priceValidUntil": "2027-01-02T16:05:51+09:00"
     },
     {
       "id": "large-laser-cameraman",
       "name": "Large Laser Cameraman",
       "category": "유닛",
       "rarity": "Mythic",
-      "value": 220,
+      "value": 110,
       "valueStatus": "single",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
@@ -1517,11 +1495,11 @@
           "id": "vvx-ctd",
           "name": "VVX 공개 가치표",
           "url": "https://cameraman-td.vaultedvaluesx.com/value-list",
-          "value": 220,
-          "unit": "자료 표기 젬",
-          "unitVerified": true,
+          "value": 110,
+          "unit": "목록 참고가치",
+          "unitVerified": false,
           "publishedAt": null,
-          "observedAt": "2026-11-16T15:51:39+09:00"
+          "observedAt": "2026-12-26T16:05:51+09:00"
         }
       ],
       "rosterObservedAt": "2026-11-14T19:51:07+09:00",
@@ -1531,15 +1509,15 @@
       ],
       "aliases": [],
       "rarityStatus": "catalog",
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
-      "priceValidUntil": "2026-11-23T15:51:39+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
+      "priceValidUntil": "2027-01-02T16:05:51+09:00"
     },
     {
       "id": "reinforced-titan-speakerman",
       "name": "Reinforced Titan Speakerman",
       "category": "유닛",
       "rarity": "Exclusive",
-      "value": 700,
+      "value": 375,
       "valueStatus": "single",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
@@ -1550,11 +1528,11 @@
           "id": "vvx-ctd",
           "name": "VVX 공개 가치표",
           "url": "https://cameraman-td.vaultedvaluesx.com/value-list",
-          "value": 700,
-          "unit": "자료 표기 젬",
-          "unitVerified": true,
+          "value": 375,
+          "unit": "목록 참고가치",
+          "unitVerified": false,
           "publishedAt": null,
-          "observedAt": "2026-11-16T15:51:39+09:00"
+          "observedAt": "2026-12-26T16:05:51+09:00"
         }
       ],
       "rosterObservedAt": "2026-11-14T19:51:07+09:00",
@@ -1564,15 +1542,15 @@
       ],
       "aliases": [],
       "rarityStatus": "catalog",
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
-      "priceValidUntil": "2026-11-23T15:51:39+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
+      "priceValidUntil": "2027-01-02T16:05:51+09:00"
     },
     {
       "id": "prototype-duo",
       "name": "Prototypes Duo",
       "category": "유닛",
       "rarity": "Exclusive",
-      "value": 500,
+      "value": 250,
       "valueStatus": "single",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
@@ -1583,11 +1561,11 @@
           "id": "vvx-ctd",
           "name": "VVX 공개 가치표",
           "url": "https://cameraman-td.vaultedvaluesx.com/value-list",
-          "value": 500,
-          "unit": "자료 표기 젬",
-          "unitVerified": true,
+          "value": 250,
+          "unit": "목록 참고가치",
+          "unitVerified": false,
           "publishedAt": null,
-          "observedAt": "2026-11-16T15:51:39+09:00"
+          "observedAt": "2026-12-26T16:05:51+09:00"
         }
       ],
       "rosterObservedAt": "2026-11-14T19:51:07+09:00",
@@ -1599,15 +1577,15 @@
         "Prototype Duo"
       ],
       "rarityStatus": "catalog",
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
-      "priceValidUntil": "2026-11-23T15:51:39+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
+      "priceValidUntil": "2027-01-02T16:05:51+09:00"
     },
     {
       "id": "camera-attack-helicopter",
       "name": "Camera Attack Helicopter",
       "category": "유닛",
       "rarity": "Mythic",
-      "value": 200,
+      "value": 135,
       "valueStatus": "single",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
@@ -1618,11 +1596,11 @@
           "id": "vvx-ctd",
           "name": "VVX 공개 가치표",
           "url": "https://cameraman-td.vaultedvaluesx.com/value-list",
-          "value": 200,
-          "unit": "자료 표기 젬",
-          "unitVerified": true,
+          "value": 135,
+          "unit": "목록 참고가치",
+          "unitVerified": false,
           "publishedAt": null,
-          "observedAt": "2026-11-16T15:51:39+09:00"
+          "observedAt": "2026-12-26T16:05:51+09:00"
         }
       ],
       "rosterObservedAt": "2026-11-14T19:51:07+09:00",
@@ -1632,8 +1610,8 @@
       ],
       "aliases": [],
       "rarityStatus": "catalog",
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
-      "priceValidUntil": "2026-11-23T15:51:39+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
+      "priceValidUntil": "2027-01-02T16:05:51+09:00"
     },
     {
       "id": "mummy-cameraman",
@@ -1654,7 +1632,7 @@
       ],
       "aliases": [],
       "rarityStatus": "catalog",
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
       "priceValidUntil": null
     },
     {
@@ -1662,7 +1640,7 @@
       "name": "Speaker Helicopter",
       "category": "유닛",
       "rarity": "Legendary",
-      "value": 35,
+      "value": 8,
       "valueStatus": "single",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
@@ -1673,11 +1651,11 @@
           "id": "vvx-ctd",
           "name": "VVX 공개 가치표",
           "url": "https://cameraman-td.vaultedvaluesx.com/value-list",
-          "value": 35,
-          "unit": "자료 표기 젬",
-          "unitVerified": true,
+          "value": 8,
+          "unit": "목록 참고가치",
+          "unitVerified": false,
           "publishedAt": null,
-          "observedAt": "2026-11-16T15:51:39+09:00"
+          "observedAt": "2026-12-26T16:05:51+09:00"
         }
       ],
       "rosterObservedAt": "2026-11-14T19:51:07+09:00",
@@ -1687,15 +1665,15 @@
       ],
       "aliases": [],
       "rarityStatus": "catalog",
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
-      "priceValidUntil": "2026-11-23T15:51:39+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
+      "priceValidUntil": "2027-01-02T16:05:51+09:00"
     },
     {
       "id": "vampire-camera-man",
       "name": "Vampire Cameraman",
       "category": "유닛",
       "rarity": "Exclusive",
-      "value": 400,
+      "value": 200,
       "valueStatus": "single",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
@@ -1706,11 +1684,11 @@
           "id": "vvx-ctd",
           "name": "VVX 공개 가치표",
           "url": "https://cameraman-td.vaultedvaluesx.com/value-list",
-          "value": 400,
-          "unit": "자료 표기 젬",
-          "unitVerified": true,
+          "value": 200,
+          "unit": "목록 참고가치",
+          "unitVerified": false,
           "publishedAt": null,
-          "observedAt": "2026-11-16T15:51:39+09:00"
+          "observedAt": "2026-12-26T16:05:51+09:00"
         }
       ],
       "rosterObservedAt": "2026-11-14T19:51:07+09:00",
@@ -1722,8 +1700,8 @@
         "Vampire Camera Man"
       ],
       "rarityStatus": "catalog",
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
-      "priceValidUntil": "2026-11-23T15:51:39+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
+      "priceValidUntil": "2027-01-02T16:05:51+09:00"
     },
     {
       "id": "werewolf-speakerman",
@@ -1744,7 +1722,7 @@
       ],
       "aliases": [],
       "rarityStatus": "catalog",
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
       "priceValidUntil": null
     },
     {
@@ -1752,7 +1730,7 @@
       "name": "Dark Speakerman",
       "category": "유닛",
       "rarity": "Legendary",
-      "value": 35,
+      "value": 8,
       "valueStatus": "single",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
@@ -1763,11 +1741,11 @@
           "id": "vvx-ctd",
           "name": "VVX 공개 가치표",
           "url": "https://cameraman-td.vaultedvaluesx.com/value-list",
-          "value": 35,
-          "unit": "자료 표기 젬",
-          "unitVerified": true,
+          "value": 8,
+          "unit": "목록 참고가치",
+          "unitVerified": false,
           "publishedAt": null,
-          "observedAt": "2026-11-16T15:51:39+09:00"
+          "observedAt": "2026-12-26T16:05:51+09:00"
         }
       ],
       "rosterObservedAt": "2026-11-14T19:51:07+09:00",
@@ -1777,8 +1755,8 @@
       ],
       "aliases": [],
       "rarityStatus": "catalog",
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
-      "priceValidUntil": "2026-11-23T15:51:39+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
+      "priceValidUntil": "2027-01-02T16:05:51+09:00"
     },
     {
       "id": "rocket-cameraman",
@@ -1799,7 +1777,7 @@
       ],
       "aliases": [],
       "rarityStatus": "catalog",
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
       "priceValidUntil": null
     },
     {
@@ -1821,7 +1799,7 @@
       ],
       "aliases": [],
       "rarityStatus": "catalog",
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
       "priceValidUntil": null
     },
     {
@@ -1843,7 +1821,7 @@
       ],
       "aliases": [],
       "rarityStatus": "catalog",
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
       "priceValidUntil": null
     },
     {
@@ -1865,7 +1843,7 @@
       ],
       "aliases": [],
       "rarityStatus": "catalog",
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
       "priceValidUntil": null
     },
     {
@@ -1887,7 +1865,7 @@
       ],
       "aliases": [],
       "rarityStatus": "catalog",
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
       "priceValidUntil": null
     },
     {
@@ -1909,7 +1887,7 @@
       ],
       "aliases": [],
       "rarityStatus": "catalog",
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
       "priceValidUntil": null
     },
     {
@@ -1931,7 +1909,7 @@
       ],
       "aliases": [],
       "rarityStatus": "catalog",
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
       "priceValidUntil": null
     },
     {
@@ -1953,7 +1931,7 @@
       ],
       "aliases": [],
       "rarityStatus": "catalog",
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
       "priceValidUntil": null
     },
     {
@@ -1975,7 +1953,7 @@
       ],
       "aliases": [],
       "rarityStatus": "catalog",
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
       "priceValidUntil": null
     },
     {
@@ -1997,7 +1975,7 @@
       ],
       "aliases": [],
       "rarityStatus": "catalog",
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
       "priceValidUntil": null
     },
     {
@@ -2019,7 +1997,7 @@
       ],
       "aliases": [],
       "rarityStatus": "catalog",
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
       "priceValidUntil": null
     },
     {
@@ -2041,7 +2019,7 @@
       ],
       "aliases": [],
       "rarityStatus": "catalog",
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
       "priceValidUntil": null
     },
     {
@@ -2063,7 +2041,7 @@
       ],
       "aliases": [],
       "rarityStatus": "catalog",
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
       "priceValidUntil": null
     },
     {
@@ -2085,7 +2063,7 @@
       ],
       "aliases": [],
       "rarityStatus": "catalog",
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
       "priceValidUntil": null
     },
     {
@@ -2093,7 +2071,7 @@
       "name": "Sand Coffin Crate",
       "category": "상자",
       "rarity": "NotApplicable",
-      "value": 235,
+      "value": 240,
       "valueStatus": "single",
       "image": "images/cameraman-td/sand-coffin-crate.webp",
       "priceQuotes": [
@@ -2101,17 +2079,17 @@
           "id": "vvx-ctd",
           "name": "VVX 공개 가치표",
           "url": "https://cameraman-td.vaultedvaluesx.com/value-list",
-          "value": 235,
-          "unit": "자료 표기 젬",
-          "unitVerified": true,
+          "value": 240,
+          "unit": "목록 참고가치",
+          "unitVerified": false,
           "publishedAt": null,
-          "observedAt": "2026-11-16T15:51:39+09:00"
+          "observedAt": "2026-12-26T16:05:51+09:00"
         }
       ],
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
-      "priceReviewedAt": "2026-11-16T15:51:39+09:00",
-      "priceValidUntil": "2026-11-23T15:51:39+09:00",
+      "priceReviewedAt": "2026-12-26T16:05:51+09:00",
+      "priceValidUntil": "2027-01-02T16:05:51+09:00",
       "note": "단일 목록 참고값 · 실제 거래 체결가 아님"
     }
   ],
@@ -2120,15 +2098,15 @@
   "rarityNote": "게임 유닛 목록의 희귀도를 표시합니다. Headless TV Man은 자료마다 등급이 달라 확인 중입니다.",
   "pricePolicy": {
     "maximumAgeDays": 7,
-    "unitVerified": true,
-    "unitNote": "원문에 젬 단위로 표기된 참고값이며 실제 거래 체결가가 아닙니다.",
+    "unitVerified": false,
+    "unitNote": "현재 원문에 단위 설명이 없어 젬·Robux·현금으로 환산하지 않습니다. 같은 목록의 숫자만 비교합니다.",
     "refreshHours": 6
   },
   "priceReview": {
-    "checkedAt": "2026-11-16T15:51:39+09:00",
+    "checkedAt": "2026-12-26T16:05:51+09:00",
     "method": "whole-public-html",
-    "priced": 46,
+    "priced": 44,
     "ranges": 0,
-    "unpriced": 16
+    "unpriced": 18
   }
 }

@@ -28,9 +28,15 @@ class PageText(HTMLParser):
     def handle_data(self,data):
         if not self.skip: self.parts.append(data)
 
-def terms_hash(html):
+def terms_hash(html, start=None, end=None):
     p=PageText();p.feed(html)
-    return hashlib.sha256(' '.join(' '.join(p.parts).split()).encode()).hexdigest()
+    text = ' '.join(' '.join(p.parts).split())
+    if start is not None or end is not None:
+        if not start or not end or text.count(start) != 1 or text.count(end) != 1:
+            raise ValueError('Reviewed terms boundaries changed')
+        first = text.index(start); last = text.index(end, first) + len(end)
+        text = text[first:last]
+    return hashlib.sha256(text.encode()).hexdigest()
 
 def get(url,allow_vvx=False):
     host=(urlparse(url).hostname or '').lower()
@@ -96,7 +102,7 @@ def fetch_source(source,now):
     for url in [source['termsUrl']]+urls:
         if not rp.can_fetch('BLOX-DECKS-price-comparison',url):raise ValueError('Robots disallow access')
     terms=read(source['termsUrl'])
-    if terms_hash(terms)!=source['reviewedTermsHash']:raise ValueError('Terms changed: review required before collection')
+    if terms_hash(terms, source.get('termsStart'), source.get('termsEnd'))!=source['reviewedTermsHash']:raise ValueError('Terms changed: review required before collection')
     prices={};dates={};links={};errors=[];consecutive=0
     for index,url in enumerate(urls):
         if index:time.sleep(source.get('requestIntervalSeconds',1))
@@ -140,17 +146,20 @@ def apply(data,sources,results,now):
                 else:status='disputed';reason='출처 간 가격 차이가 커서 비교 보류'
         elif len(quotes)==1:
             value=quotes[0]['value'];status='single';reason='단일 출처 표기값 참고 · 비교 평균 아님';count+=1
-        item.update(value=value,valueStatus=status,valueBasis='public-comparison-v1',trend='stable',note=reason,priceQuotes=quotes)
+        expiry = min([now] + [datetime.fromisoformat(q['publishedAt'].replace('Z','+00:00')) for q in quotes if q.get('publishedAt')]) + timedelta(days=7)
+        item.update(priceReviewedAt=stamp, priceValidUntil=expiry.isoformat(timespec='seconds') if quotes else None,
+                    value=value,valueStatus=status,valueBasis='public-comparison-v1',trend='stable',note=reason,priceQuotes=quotes)
         # Initial replacement of provisional points is not a market move.
         if previous is not None and value is not None and previous!=value:
             changed.append({'id':item['id'],'oldValue':previous,'value':value})
         if previous!=value or oldquotes!=quotes:item['valueUpdatedAt']=stamp
-    data.update(pricingMode='comparison',valueUnit='거래가치',updated=stamp[:10],source='공개 출처 숫자 참고 · 비교 평균/단일 출처/VVX 참고값 구분 · 실거래 완료가 아님')
+    data.update(pricePolicy={'maximumAgeDays':7,'unitVerified':True,'unitNote':'공개 출처의 게임 내 거래 참고값이며 실제 거래 체결가가 아닙니다.','refreshHours':6}, priceReview={'checkedAt':stamp,'method':'public-html','priced':count,'ranges':0,'unpriced':len(data['items'])-count}, pricingMode='comparison',valueUnit='거래가치',updated=stamp[:10],source='공개 출처 숫자 참고 · 비교 평균/단일 출처/VVX 참고값 구분 · 실거래 완료가 아님')
     return count,changed
 
 def run(root=ROOT,fetcher=fetch_source,write=False):
     config=json.loads((root/'tools/comparison-sources.json').read_text());now=datetime.now(ZoneInfo('Asia/Seoul'));results={};errors=[]
     for s in config['sources']:
+        if s.get('enabled') is False: continue
         try:
             results[s['id']]=fetcher(s,now)
             if len(results[s['id']])>3:
