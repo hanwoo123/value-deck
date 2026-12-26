@@ -6,7 +6,7 @@ import re
 from urllib.robotparser import RobotFileParser
 from zoneinfo import ZoneInfo
 from public_sources import page_array
-from update_comparisons import get, terms_hash
+from update_comparisons import get, terms_hash, PageText
 from update_values import key, number, source_error
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -16,9 +16,16 @@ def read_rows(source):
     policy = RobotFileParser(); policy.parse(robots.splitlines())
     if not all(policy.can_fetch('BLOX-DECKS-price-comparison', u) for u in [source['url'], source['termsUrl']]):
         raise ValueError('Robots disallow access')
-    if terms_hash(get(source['termsUrl'], allow_vvx=True)) != source['reviewedTermsHash']:
+    if terms_hash(get(source['termsUrl'], allow_vvx=True), source.get('termsStart'), source.get('termsEnd')) != source['reviewedTermsHash']:
         raise ValueError('Terms changed: review required before collection')
-    rows = page_array(get(source['url'], allow_vvx=True), 'items')
+    html = get(source['url'], allow_vvx=True)
+    rows = page_array(html, 'items')
+    if source.get('unitEvidenceText'):
+        text = PageText(); text.feed(html)
+        if source['unitEvidenceText'] not in ' '.join(' '.join(text.parts).split()):
+            raise ValueError('Published unit evidence changed')
+    ignored = {key(n) for n in source.get('ignoredAmbiguousNames', [])}
+    rows = [r for r in rows if key(r['name']) not in ignored]
     if len(rows) < source['minimumCatalogItems']:
         raise ValueError('Unexpected public catalog coverage')
     names = set()

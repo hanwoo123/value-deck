@@ -16,6 +16,22 @@ class ComparisonTests(unittest.TestCase):
     now=datetime(2026,11,6,9,tzinfo=ZoneInfo('Asia/Seoul'))
     sources=[{'id':'a','name':'A','url':'https://a.example/values'},{'id':'b','name':'B','url':'https://b.example/values'}]
     def data(self):return {'items':[{'id':'venom','name':'Venom','category':'열매','value':300,'valueBasis':'operator-rules-v1','prevValue':1,'demand':10}]}
+    def test_terms_body_hash_ignores_shell_but_rejects_body_changes(self):
+        start='Reviewed terms start'; end='Reviewed terms end'
+        a='<nav>Loading account</nav><main>'+start+' Public reading allowed. '+end+'</main>'
+        b=a.replace('Loading account','New menu')
+        self.assertEqual(m.terms_hash(a,start,end),m.terms_hash(b,start,end))
+        self.assertNotEqual(m.terms_hash(a,start,end),m.terms_hash(a.replace('allowed','denied'),start,end))
+        with self.assertRaises(ValueError):m.terms_hash('<p>redirect</p>',start,end)
+    def test_blox_quotes_expire_from_oldest_publication_and_keep_missing_unpriced(self):
+        d=self.data();published='2026-11-05T00:00:00+00:00'
+        m.apply(d,self.sources,{'a':({'venom':D(100)},{'venom':published})},self.now)
+        item=d['items'][0]
+        self.assertEqual(item['priceValidUntil'],'2026-11-12T00:00:00+00:00')
+        self.assertEqual(d['pricePolicy']['maximumAgeDays'],7)
+        m.apply(d,self.sources,{},self.now)
+        self.assertIsNone(item['value']);self.assertIsNone(item['priceValidUntil'])
+
     def test_initial_reference_points_are_not_prices_or_percentage_baseline(self):
         d=self.data();count,changes=m.apply(d,self.sources,{'a':({'venom':D(100)},{}),'b':({'venom':D(120)},{})},self.now)
         self.assertEqual(count,1);self.assertEqual(changes,[]);self.assertEqual(d['items'][0]['value'],110)

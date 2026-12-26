@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-26",
-  "valueUnit": "목록 참고가치",
+  "updated": "2026-12-26",
+  "valueUnit": "Fins",
   "pricingMode": "comparison",
   "rarities": [
     "Limited",
@@ -29,7 +29,7 @@
       "name": "Erebus",
       "category": "열매",
       "rarity": "Mythic",
-      "value": 50,
+      "value": 25,
       "valueStatus": "single",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
@@ -40,11 +40,11 @@
           "id": "vvx-king",
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 50,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "value": 25,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "verified",
@@ -64,32 +64,21 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "demon-fruit",
       "name": "Demon Fruit",
       "category": "열매",
       "rarity": "Legendary",
-      "value": 7,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "images/king-legacy/demon-fruit.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 7,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "verified",
       "rarityBasis": "item",
       "raritySourceIds": [
@@ -107,32 +96,21 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "tree-fruit",
       "name": "Tree Fruit",
       "category": "열매",
       "rarity": "Legendary",
-      "value": 10,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "images/king-legacy/tree-fruit.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 10,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "verified",
       "rarityBasis": "item",
       "raritySourceIds": [
@@ -150,32 +128,21 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "phoenix-fruit",
       "name": "Phoenix Fruit",
       "category": "열매",
       "rarity": "Legendary",
-      "value": 5,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "images/king-legacy/phoenix-fruit.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 5,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "verified",
       "rarityBasis": "item",
       "raritySourceIds": [
@@ -193,32 +160,21 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "gate-fruit",
       "name": "Gate Fruit",
       "category": "열매",
       "rarity": "Legendary",
-      "value": 5,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "images/king-legacy/gate-fruit.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 5,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "verified",
       "rarityBasis": "item",
       "raritySourceIds": [
@@ -236,8 +192,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "dragon-fruit",
@@ -256,10 +212,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 15,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "verified",
@@ -280,32 +236,21 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "melody-fruit",
       "name": "Melody Fruit",
       "category": "열매",
       "rarity": "Legendary",
-      "value": 2,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "images/king-legacy/melody-fruit.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 2,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "verified",
       "rarityBasis": "item",
       "raritySourceIds": [
@@ -323,32 +268,21 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "dough-fruit",
       "name": "Dough Fruit",
       "category": "열매",
       "rarity": "Legendary",
-      "value": 5,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "images/king-legacy/dough-fruit.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 5,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "verified",
       "rarityBasis": "item",
       "raritySourceIds": [
@@ -366,32 +300,21 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "pter-fruit",
       "name": "Pter Fruit",
       "category": "열매",
       "rarity": "Mythic",
-      "value": 3,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "images/king-legacy/pter-fruit.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 3,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "verified",
       "rarityBasis": "item",
       "raritySourceIds": [
@@ -409,32 +332,21 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "toy-fruit",
       "name": "Toy Fruit",
       "category": "열매",
       "rarity": "Legendary",
-      "value": 1,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "images/king-legacy/toy-fruit.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 1,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "verified",
       "rarityBasis": "item",
       "raritySourceIds": [
@@ -452,32 +364,21 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "spino-fruit",
       "name": "Spino Fruit",
       "category": "열매",
       "rarity": "Rare",
-      "value": 4,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "images/king-legacy/spino-fruit.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 4,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "verified",
       "rarityBasis": "item",
       "raritySourceIds": [
@@ -495,32 +396,21 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "allo-fruit",
       "name": "Allo Fruit",
       "category": "열매",
       "rarity": "Rare",
-      "value": 3,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "images/king-legacy/allo-fruit.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 3,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "verified",
       "rarityBasis": "item",
       "raritySourceIds": [
@@ -538,32 +428,21 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "rumble-fruit",
       "name": "Rumble Fruit",
       "category": "열매",
       "rarity": "Epic",
-      "value": 1,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "images/king-legacy/rumble-fruit.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 1,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "verified",
       "rarityBasis": "item",
       "raritySourceIds": [
@@ -581,32 +460,21 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "brachio-fruit",
       "name": "Brachio Fruit",
       "category": "열매",
       "rarity": "Rare",
-      "value": 2,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "images/king-legacy/brachio-fruit.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 2,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "verified",
       "rarityBasis": "item",
       "raritySourceIds": [
@@ -624,32 +492,21 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "palm-fruit",
       "name": "Palm Fruit",
       "category": "열매",
       "rarity": "Rare",
-      "value": 2,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "images/king-legacy/palm-fruit.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 2,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "verified",
       "rarityBasis": "item",
       "raritySourceIds": [
@@ -667,32 +524,21 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "gas-fruit",
       "name": "Gas Fruit",
       "category": "열매",
       "rarity": "Epic",
-      "value": 1,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "images/king-legacy/gas-fruit.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 1,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "verified",
       "rarityBasis": "item",
       "raritySourceIds": [
@@ -710,32 +556,21 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "magma-fruit",
       "name": "Magma Fruit",
       "category": "열매",
       "rarity": "Epic",
-      "value": 1,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "images/king-legacy/magma-fruit.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 1,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "verified",
       "rarityBasis": "item",
       "raritySourceIds": [
@@ -753,32 +588,21 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "light-fruit",
       "name": "Light Fruit",
       "category": "열매",
       "rarity": "Epic",
-      "value": 1,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "images/king-legacy/light-fruit.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 1,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "verified",
       "rarityBasis": "item",
       "raritySourceIds": [
@@ -796,32 +620,21 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "quake-fruit",
       "name": "Quake Fruit",
       "category": "열매",
       "rarity": "Epic",
-      "value": 1,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "images/king-legacy/quake-fruit.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 1,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "verified",
       "rarityBasis": "item",
       "raritySourceIds": [
@@ -839,32 +652,21 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "flame-fruit",
       "name": "Flame Fruit",
       "category": "열매",
       "rarity": "Epic",
-      "value": 1,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "images/king-legacy/flame-fruit.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 1,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "verified",
       "rarityBasis": "item",
       "raritySourceIds": [
@@ -882,32 +684,21 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "snow-fruit",
       "name": "Snow Fruit",
       "category": "열매",
       "rarity": "Epic",
-      "value": 1,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "images/king-legacy/perm-snow.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 1,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "verified",
       "rarityBasis": "item",
       "raritySourceIds": [
@@ -925,32 +716,21 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "ice-fruit",
       "name": "Ice Fruit",
       "category": "열매",
       "rarity": "Epic",
-      "value": 1,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "images/king-legacy/ice-fruit.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 1,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "verified",
       "rarityBasis": "item",
       "raritySourceIds": [
@@ -968,32 +748,21 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "control-fruit",
       "name": "Control Fruit",
       "category": "열매",
       "rarity": "Rare",
-      "value": 0.75,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "images/king-legacy/control-fruit.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 0.75,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "verified",
       "rarityBasis": "item",
       "raritySourceIds": [
@@ -1011,32 +780,21 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "buddha-fruit",
       "name": "Buddha Fruit",
       "category": "열매",
       "rarity": "Rare",
-      "value": 0.75,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "images/king-legacy/perm-buddha.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 0.75,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "verified",
       "rarityBasis": "item",
       "raritySourceIds": [
@@ -1054,32 +812,21 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "gravity-fruit",
       "name": "Gravity Fruit",
       "category": "열매",
       "rarity": "Rare",
-      "value": 0.75,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "images/king-legacy/gravity-fruit.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 0.75,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "verified",
       "rarityBasis": "item",
       "raritySourceIds": [
@@ -1097,32 +844,21 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "dark-fruit",
       "name": "Dark Fruit",
       "category": "열매",
       "rarity": "Rare",
-      "value": 0.75,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "images/king-legacy/dark-fruit.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 0.75,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "verified",
       "rarityBasis": "item",
       "raritySourceIds": [
@@ -1140,8 +876,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "noirceur",
@@ -1160,10 +896,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 3500,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "verified",
@@ -1184,8 +920,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "cerulean-blossom",
@@ -1204,10 +940,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 1800,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "verified",
@@ -1228,8 +964,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "ancient-sword",
@@ -1248,10 +984,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 350,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "verified",
@@ -1272,8 +1008,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "true-muramasa",
@@ -1305,7 +1041,7 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
       "priceValidUntil": null
     },
     {
@@ -1325,10 +1061,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 30,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "verified",
@@ -1349,8 +1085,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "dread-broom",
@@ -1381,7 +1117,7 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
       "priceValidUntil": null
     },
     {
@@ -1389,24 +1125,13 @@
       "name": "Ethereal",
       "category": "무기",
       "rarity": "Legendary",
-      "value": 4.5,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "images/king-legacy/ethereal.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 4.5,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "verified",
       "rarityBasis": "item",
       "raritySourceIds": [
@@ -1425,32 +1150,21 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "phoenix-blade",
       "name": "Phoenix Blade",
       "category": "무기",
       "rarity": "Epic",
-      "value": 4.5,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "images/king-legacy/phoenix-blade.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 4.5,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "verified",
       "rarityBasis": "item",
       "raritySourceIds": [
@@ -1469,32 +1183,21 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "acroscythe",
       "name": "Acroscythe",
       "category": "무기",
       "rarity": "Legendary",
-      "value": 4,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "images/king-legacy/acroscythe.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 4,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "verified",
       "rarityBasis": "item",
       "raritySourceIds": [
@@ -1513,32 +1216,21 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "scepter-of-flames",
       "name": "Scepter of Flames",
       "category": "무기",
       "rarity": "Epic",
-      "value": 7,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "images/king-legacy/scepter-of-flames.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 7,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "verified",
       "rarityBasis": "item",
       "raritySourceIds": [
@@ -1557,32 +1249,21 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "authentic-triple-katana",
       "name": "Authentic Triple Katana",
       "category": "무기",
       "rarity": "Legendary",
-      "value": 3.5,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "images/king-legacy/authentic-triple-katana.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 3.5,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "verified",
       "rarityBasis": "item",
       "raritySourceIds": [
@@ -1601,32 +1282,21 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "avalon",
       "name": "Avalon",
       "category": "무기",
       "rarity": "Legendary",
-      "value": 1,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "images/king-legacy/avalon.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 1,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "verified",
       "rarityBasis": "item",
       "raritySourceIds": [
@@ -1645,32 +1315,21 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "longaevus",
       "name": "Longaevus",
       "category": "무기",
       "rarity": "Legendary",
-      "value": 1,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "images/king-legacy/longaevus.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 1,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "verified",
       "rarityBasis": "item",
       "raritySourceIds": [
@@ -1689,32 +1348,21 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "daybreak-cleaver",
       "name": "Daybreak Cleaver",
       "category": "무기",
       "rarity": "Epic",
-      "value": 1,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "images/king-legacy/daybreak-cleaver.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 1,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "verified",
       "rarityBasis": "item",
       "raritySourceIds": [
@@ -1733,32 +1381,21 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "aquatic-anchor",
       "name": "Aquatic Anchor",
       "category": "무기",
       "rarity": "Epic",
-      "value": 1,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "images/king-legacy/aquatic-anchor.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 1,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "verified",
       "rarityBasis": "item",
       "raritySourceIds": [
@@ -1777,8 +1414,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "dragon-band",
@@ -1797,10 +1434,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 350,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "verified",
@@ -1820,15 +1457,15 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "crustacean-armor",
       "name": "Crustacean Armor",
       "category": "장비",
       "rarity": "Legendary",
-      "value": 120,
+      "value": 60,
       "valueStatus": "single",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
@@ -1839,11 +1476,11 @@
           "id": "vvx-king",
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 120,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "value": 60,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "verified",
@@ -1863,8 +1500,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "exp-crown",
@@ -1883,10 +1520,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 200,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "verified",
@@ -1908,8 +1545,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "water-kimono",
@@ -1928,10 +1565,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 42.5,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "verified",
@@ -1951,8 +1588,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "drakenfyr-cape",
@@ -1971,10 +1608,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 13,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "verified",
@@ -1994,8 +1631,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "night-necklace",
@@ -2014,10 +1651,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 19,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "verified",
@@ -2037,8 +1674,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "oceanic-tanto",
@@ -2057,10 +1694,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 12,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "verified",
@@ -2080,8 +1717,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "dominion-cloak",
@@ -2100,10 +1737,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 10,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "verified",
@@ -2123,32 +1760,21 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "inferno-cloak",
       "name": "Inferno Cloak",
       "category": "장비",
       "rarity": "Legendary",
-      "value": 4,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "images/king-legacy/inferno-cloak.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 4,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "verified",
       "rarityBasis": "item",
       "raritySourceIds": [
@@ -2166,32 +1792,21 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "floffy-glasses",
       "name": "Floffy Glasses",
       "category": "장비",
       "rarity": "Legendary",
-      "value": 4,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "images/king-legacy/floffy-glasses.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 4,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "verified",
       "rarityBasis": "item",
       "raritySourceIds": [
@@ -2209,32 +1824,21 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "glacies-shoulder",
       "name": "Glacies Shoulder",
       "category": "장비",
       "rarity": "Limited",
-      "value": 4,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "images/king-legacy/glacies-shoulder.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 4,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "verified",
       "rarityBasis": "item",
       "raritySourceIds": [
@@ -2254,32 +1858,21 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "nativitatis",
       "name": "Nativitatis",
       "category": "장비",
       "rarity": "Limited",
-      "value": 4,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "images/king-legacy/nativitatis.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 4,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "verified",
       "rarityBasis": "item",
       "raritySourceIds": [
@@ -2298,32 +1891,21 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "green-dryadalis",
       "name": "Green Dryadalis",
       "category": "장비",
       "rarity": "Limited",
-      "value": 4,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "images/king-legacy/green-dryadalis.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 4,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "verified",
       "rarityBasis": "item",
       "raritySourceIds": [
@@ -2342,32 +1924,21 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "cervus",
       "name": "Cervus",
       "category": "장비",
       "rarity": "Limited",
-      "value": 4,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "images/king-legacy/cervus.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 4,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "verified",
       "rarityBasis": "item",
       "raritySourceIds": [
@@ -2386,32 +1957,21 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "dark-beard-hat",
       "name": "Dark Beard Hat",
       "category": "장비",
       "rarity": "Legendary",
-      "value": 3.5,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "images/king-legacy/dark-beard-hat.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 3.5,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "verified",
       "rarityBasis": "item",
       "raritySourceIds": [
@@ -2429,32 +1989,21 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "abyss-sentinel-armor",
       "name": "Abyss Sentinel Armor",
       "category": "장비",
       "rarity": "Epic",
-      "value": 2,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "images/king-legacy/abyss-sentinel-armor.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 2,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "verified",
       "rarityBasis": "item",
       "raritySourceIds": [
@@ -2472,32 +2021,21 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "metal-fin",
       "name": "Metal Fin",
       "category": "장비",
       "rarity": "Epic",
-      "value": 1.5,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "images/king-legacy/metal-fin.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 1.5,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "verified",
       "rarityBasis": "item",
       "raritySourceIds": [
@@ -2515,32 +2053,21 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "oceanic-tentacle",
       "name": "Oceanic Tentacle",
       "category": "장비",
       "rarity": "Epic",
-      "value": 1,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "images/king-legacy/oceanic-tentacle.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 1,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "verified",
       "rarityBasis": "item",
       "raritySourceIds": [
@@ -2558,32 +2085,21 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "tomoe-taiko",
       "name": "Tomoe Taiko",
       "category": "장비",
       "rarity": "Epic",
-      "value": 1,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "images/king-legacy/tomoe-taiko.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 1,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "verified",
       "rarityBasis": "item",
       "raritySourceIds": [
@@ -2601,32 +2117,21 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "lucidus-coat",
       "name": "Lucidus Coat",
       "category": "장비",
       "rarity": "Epic",
-      "value": 1,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "images/king-legacy/lucidus-coat.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 1,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "verified",
       "rarityBasis": "item",
       "raritySourceIds": [
@@ -2644,32 +2149,21 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "sally-crown",
       "name": "Sally Crown",
       "category": "장비",
       "rarity": "Epic",
-      "value": 1,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "images/king-legacy/sally-crown.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 1,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "verified",
       "rarityBasis": "item",
       "raritySourceIds": [
@@ -2687,32 +2181,21 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "dragon-necklace",
       "name": "Dragon Necklace",
       "category": "장비",
       "rarity": "Legendary",
-      "value": 1,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "images/king-legacy/dragon-necklace.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 1,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "verified",
       "rarityBasis": "item",
       "raritySourceIds": [
@@ -2730,32 +2213,21 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "tengu-mask",
       "name": "Tengu Mask",
       "category": "장비",
       "rarity": "Epic",
-      "value": 1,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "images/king-legacy/tengu-mask.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 1,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "verified",
       "rarityBasis": "item",
       "raritySourceIds": [
@@ -2773,32 +2245,21 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "oni-mask",
       "name": "Oni Mask",
       "category": "장비",
       "rarity": "Epic",
-      "value": 1,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "images/king-legacy/oni-mask.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 1,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "verified",
       "rarityBasis": "item",
       "raritySourceIds": [
@@ -2816,32 +2277,21 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "shadow-cloak",
       "name": "Shadow Cloak",
       "category": "장비",
       "rarity": "Uncommon",
-      "value": 1,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "images/king-legacy/shadow-cloak.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 1,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "verified",
       "rarityBasis": "item",
       "raritySourceIds": [
@@ -2859,32 +2309,21 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "sentinel-armor",
       "name": "Sentinel Armor",
       "category": "장비",
       "rarity": "Uncommon",
-      "value": 1,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "images/king-legacy/sentinel-armor.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 1,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "verified",
       "rarityBasis": "item",
       "raritySourceIds": [
@@ -2902,32 +2341,21 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "flame-hair",
       "name": "Flame Hair",
       "category": "장비",
       "rarity": "Epic",
-      "value": 1,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "images/king-legacy/flame-hair.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 1,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "verified",
       "rarityBasis": "item",
       "raritySourceIds": [
@@ -2945,32 +2373,21 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "crimson-scarf",
       "name": "Crimson Scarf",
       "category": "장비",
       "rarity": "Epic",
-      "value": 1,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "images/king-legacy/crimson-scarf.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 1,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "verified",
       "rarityBasis": "item",
       "raritySourceIds": [
@@ -2988,8 +2405,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "depth-kings-tail",
@@ -3022,7 +2439,7 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
       "priceValidUntil": null
     },
     {
@@ -3056,7 +2473,7 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
       "priceValidUntil": null
     },
     {
@@ -3064,24 +2481,13 @@
       "name": "Turtle Core",
       "category": "재료",
       "rarity": "Unknown",
-      "value": 2.5,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 2.5,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "unverified",
       "rarityBasis": "item",
       "raritySourceIds": [
@@ -3101,8 +2507,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "depth-kings-blood",
@@ -3135,7 +2541,7 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
       "priceValidUntil": null
     },
     {
@@ -3169,7 +2575,7 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
       "priceValidUntil": null
     },
     {
@@ -3203,7 +2609,7 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
       "priceValidUntil": null
     },
     {
@@ -3223,10 +2629,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 775,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "not-applicable",
@@ -3246,8 +2652,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "conqueror",
@@ -3266,10 +2672,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 1200,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "not-applicable",
@@ -3289,8 +2695,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "blazeice-pack",
@@ -3309,10 +2715,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 375,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "not-applicable",
@@ -3332,8 +2738,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "1-slot-passive",
@@ -3352,10 +2758,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 290,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "not-applicable",
@@ -3375,8 +2781,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "2x-money",
@@ -3395,10 +2801,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 265,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "not-applicable",
@@ -3418,8 +2824,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "2x-drop-item",
@@ -3438,10 +2844,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 300,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "not-applicable",
@@ -3461,8 +2867,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "night-blade",
@@ -3481,10 +2887,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 300,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "not-applicable",
@@ -3504,8 +2910,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "coffin-boat",
@@ -3524,10 +2930,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 90,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "not-applicable",
@@ -3547,15 +2953,15 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "1-fruit-storage",
       "name": "+1 Fruit Storage",
       "category": "게임패스",
       "rarity": "NotApplicable",
-      "value": 85,
+      "value": 130,
       "valueStatus": "single",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
@@ -3566,11 +2972,11 @@
           "id": "vvx-king",
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 85,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "value": 130,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "not-applicable",
@@ -3590,8 +2996,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "legacy-pose",
@@ -3610,10 +3016,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 110,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "not-applicable",
@@ -3633,8 +3039,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "animation-any",
@@ -3653,10 +3059,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 30,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "not-applicable",
@@ -3676,32 +3082,21 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "2x-exp-12-hours",
       "name": "2x exp (12 hours)",
       "category": "게임패스",
       "rarity": "NotApplicable",
-      "value": 5.5,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "images/king-legacy/2x-exp-12-hours.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 5.5,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "not-applicable",
       "rarityBasis": "product-group",
       "raritySourceIds": [
@@ -3719,32 +3114,21 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "race-rerolls",
       "name": "Race Rerolls",
       "category": "게임패스",
       "rarity": "NotApplicable",
-      "value": 4,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "images/king-legacy/race-rerolls.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 4,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "not-applicable",
       "rarityBasis": "product-group",
       "raritySourceIds": [
@@ -3762,32 +3146,21 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "refund-stats",
       "name": "Refund Stats",
       "category": "게임패스",
       "rarity": "NotApplicable",
-      "value": 2.5,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "images/king-legacy/refund-stats.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 2.5,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "not-applicable",
       "rarityBasis": "product-group",
       "raritySourceIds": [
@@ -3805,8 +3178,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "hellroot-bundle",
@@ -3825,10 +3198,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 3000,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "not-applicable",
@@ -3848,8 +3221,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "primal-pack",
@@ -3868,10 +3241,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 500,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "not-applicable",
@@ -3891,8 +3264,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "acrospear-mats",
@@ -3911,10 +3284,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 32.5,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "not-applicable",
@@ -3934,8 +3307,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "cyborg-v2-mats",
@@ -3954,10 +3327,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 22.1,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "not-applicable",
@@ -3977,8 +3350,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "spark-stone-mats",
@@ -3997,10 +3370,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 35,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "not-applicable",
@@ -4020,8 +3393,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "phoenix-blade-v2-mats",
@@ -4040,10 +3413,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 27.5,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "not-applicable",
@@ -4063,8 +3436,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "dark-stone-mats",
@@ -4083,10 +3456,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 25.5,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "not-applicable",
@@ -4106,8 +3479,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "poison-stone-mats",
@@ -4126,10 +3499,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 22.5,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "not-applicable",
@@ -4149,8 +3522,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "blaze-stone-mats",
@@ -4169,10 +3542,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 14.5,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "not-applicable",
@@ -4192,8 +3565,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "abyss-stone-mats",
@@ -4212,10 +3585,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 13,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "not-applicable",
@@ -4235,8 +3608,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "gale-stone-mats",
@@ -4255,10 +3628,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 11.5,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "not-applicable",
@@ -4278,32 +3651,21 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "bloodthirsty-stone-mats",
       "name": "Bloodthirsty Stone (Mats)",
       "category": "번들",
       "rarity": "NotApplicable",
-      "value": 6,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "images/king-legacy/bloodthirsty-stone-mats.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 6,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "not-applicable",
       "rarityBasis": "product-group",
       "raritySourceIds": [
@@ -4321,32 +3683,21 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "light-stone-mats",
       "name": "Light Stone (Mats)",
       "category": "번들",
       "rarity": "NotApplicable",
-      "value": 7,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "images/king-legacy/light-stone-mats.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 7,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "not-applicable",
       "rarityBasis": "product-group",
       "raritySourceIds": [
@@ -4364,32 +3715,21 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "glacier-stone-mats",
       "name": "Glacier Stone (Mats)",
       "category": "번들",
       "rarity": "NotApplicable",
-      "value": 5.5,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "images/king-legacy/glacier-stone-mats.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 5.5,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "not-applicable",
       "rarityBasis": "product-group",
       "raritySourceIds": [
@@ -4407,32 +3747,21 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "tempestas-stone-mats",
       "name": "Tempestas Stone (Mats)",
       "category": "번들",
       "rarity": "NotApplicable",
-      "value": 5,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "images/king-legacy/tempestas-stone-mats.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 5,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "not-applicable",
       "rarityBasis": "product-group",
       "raritySourceIds": [
@@ -4450,32 +3779,21 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "disillusion-stone-mats",
       "name": "Disillusion Stone (Mats)",
       "category": "번들",
       "rarity": "NotApplicable",
-      "value": 1,
-      "valueStatus": "single",
+      "value": null,
+      "valueStatus": "insufficient",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
       "image": "images/king-legacy/disillusion-stone-mats.webp",
-      "note": "단일 목록 참고값 · 실제 거래 체결가 아님",
-      "priceQuotes": [
-        {
-          "id": "vvx-king",
-          "name": "VVX 공개 가치표",
-          "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 1,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
-          "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
-        }
-      ],
+      "note": "현재 원문에 확인되는 숫자 없음 · 합산 보류",
+      "priceQuotes": [],
       "rarityStatus": "not-applicable",
       "rarityBasis": "product-group",
       "raritySourceIds": [
@@ -4493,15 +3811,15 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "perm-erebus",
       "name": "Perm Erebus",
       "category": "영구 열매",
       "rarity": "Mythic",
-      "value": 1700,
+      "value": 1500,
       "valueStatus": "single",
       "valueBasis": "reviewed-public-list-v2",
       "trend": "stable",
@@ -4512,11 +3830,11 @@
           "id": "vvx-king",
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
-          "value": 1700,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "value": 1500,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "base-fruit",
@@ -4536,8 +3854,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "perm-dragon",
@@ -4556,10 +3874,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 1700,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "base-fruit",
@@ -4580,8 +3898,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "perm-dough",
@@ -4600,10 +3918,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 1200,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "base-fruit",
@@ -4623,8 +3941,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "perm-phoenix",
@@ -4643,10 +3961,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 1400,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "base-fruit",
@@ -4666,8 +3984,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "perm-pter",
@@ -4686,10 +4004,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 1000,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "base-fruit",
@@ -4709,8 +4027,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "perm-tree",
@@ -4729,10 +4047,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 1500,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "base-fruit",
@@ -4752,8 +4070,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "perm-gate",
@@ -4772,10 +4090,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 690,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "base-fruit",
@@ -4795,8 +4113,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "perm-toy",
@@ -4815,10 +4133,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 637.5,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "base-fruit",
@@ -4838,8 +4156,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "perm-melody",
@@ -4858,10 +4176,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 615,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "base-fruit",
@@ -4881,8 +4199,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "perm-demon",
@@ -4901,10 +4219,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 1400,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "base-fruit",
@@ -4924,8 +4242,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "perm-quake",
@@ -4944,10 +4262,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 500,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "base-fruit",
@@ -4967,8 +4285,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "perm-rumble",
@@ -4987,10 +4305,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 410,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "base-fruit",
@@ -5010,8 +4328,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "perm-gas",
@@ -5030,10 +4348,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 410,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "base-fruit",
@@ -5053,8 +4371,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "perm-control",
@@ -5073,10 +4391,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 325,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "base-fruit",
@@ -5096,8 +4414,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "perm-light",
@@ -5116,10 +4434,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 670,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "base-fruit",
@@ -5139,8 +4457,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "perm-snow",
@@ -5159,10 +4477,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 265,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "base-fruit",
@@ -5182,8 +4500,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "perm-spino",
@@ -5202,10 +4520,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 250,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "base-fruit",
@@ -5225,8 +4543,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "perm-gravity",
@@ -5245,10 +4563,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 215,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "base-fruit",
@@ -5268,8 +4586,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "perm-buddha",
@@ -5288,10 +4606,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 210,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "base-fruit",
@@ -5311,8 +4629,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "perm-flame",
@@ -5331,10 +4649,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 205,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "base-fruit",
@@ -5354,8 +4672,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "perm-allo",
@@ -5374,10 +4692,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 50,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "base-fruit",
@@ -5397,8 +4715,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "perm-magma",
@@ -5417,10 +4735,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 190,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "base-fruit",
@@ -5440,8 +4758,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "perm-brachio",
@@ -5460,10 +4778,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 175,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "base-fruit",
@@ -5483,8 +4801,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "perm-venom",
@@ -5503,10 +4821,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 155,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "base-fruit",
@@ -5526,8 +4844,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "perm-ice",
@@ -5546,10 +4864,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 125,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "base-fruit",
@@ -5569,8 +4887,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "perm-dark",
@@ -5589,10 +4907,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 400,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "base-fruit",
@@ -5612,8 +4930,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "perm-love",
@@ -5632,10 +4950,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 110,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "base-fruit",
@@ -5655,8 +4973,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "perm-rubber",
@@ -5675,10 +4993,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 45,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "base-fruit",
@@ -5698,8 +5016,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "perm-paw",
@@ -5718,10 +5036,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 45,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "base-fruit",
@@ -5742,8 +5060,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "perm-telekinesis",
@@ -5762,10 +5080,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 25,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "base-fruit",
@@ -5785,8 +5103,8 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     },
     {
       "id": "perm-bomb",
@@ -5805,10 +5123,10 @@
           "name": "VVX 공개 가치표",
           "url": "https://king-legacy.vaultedvaluesx.com/value-list",
           "value": 12.5,
-          "unit": "목록 참고가치",
-          "unitVerified": false,
+          "unit": "Fins",
+          "unitVerified": true,
           "publishedAt": null,
-          "observedAt": "2026-11-26T06:51:07+09:00"
+          "observedAt": "2026-12-26T16:05:53+09:00"
         }
       ],
       "rarityStatus": "base-fruit",
@@ -5828,23 +5146,23 @@
           "observedAt": "2026-11-14T18:38:17+09:00"
         }
       ],
-      "priceReviewedAt": "2026-11-26T06:51:07+09:00",
-      "priceValidUntil": "2026-12-03T06:51:07+09:00"
+      "priceReviewedAt": "2026-12-26T16:05:53+09:00",
+      "priceValidUntil": "2027-01-02T16:05:53+09:00"
     }
   ],
   "rarityCheckedAt": "2026-11-14T19:16:23+09:00",
   "rarityNote": "등급은 게임 희귀도 기준입니다. 영구 열매는 해당 열매의 등급으로 분류하며, 패스·재료 묶음은 별도 표시합니다. 신규 재료 6개는 등급 미확인입니다.",
   "pricePolicy": {
     "maximumAgeDays": 7,
-    "unitVerified": false,
-    "unitNote": "원문이 단위를 명시하지 않아 Fins·Robux·현금으로 환산하지 않습니다. 같은 목록의 숫자만 비교합니다.",
+    "unitVerified": true,
+    "unitNote": "현재 원문의 Value = Fins 표기를 확인한 참고값이며 실제 거래 체결가가 아닙니다.",
     "refreshHours": 6
   },
   "priceReview": {
-    "checkedAt": "2026-11-26T06:51:07+09:00",
+    "checkedAt": "2026-12-26T16:05:53+09:00",
     "method": "whole-public-html",
-    "priced": 129,
+    "priced": 67,
     "ranges": 0,
-    "unpriced": 7
+    "unpriced": 69
   }
 }

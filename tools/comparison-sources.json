@@ -8,8 +8,8 @@
       "robotsUrl": "https://bloxfruitsvalues.gg/robots.txt",
       "parser": "bloxfruitsvalues",
       "minimumPrices": 70,
-      "reviewedTermsHash": "c78ecf0f4042be261f0c3160f51bb655196dc222884ba695c68d230e13acb9a4",
-      "reviewedAt": "2026-11-06",
+      "reviewedTermsHash": "23849f2d9a0cef2ba528ed9cf08567b8cd18f9d97e39d01f01b7de8cf536ca51",
+      "reviewedAt": "2026-12-26",
       "reviewResult": "No explicit prohibition of read-only public numeric comparison found in reviewed terms; not an express republication license. No private/API access, original prose, ratings or images collected.",
       "itemNames": {
         "1-fruit-storage": "Fruit Storage",
@@ -18,7 +18,9 @@
         "eagle-requiem": "Requiem Eagle",
         "eagle-glacier": "Glacier Eagle",
         "meme-meme": "Meme"
-      }
+      },
+      "termsStart": "The rules for using Blox Fruits Values.",
+      "termsEnd": "See also our Privacy Policy ."
     },
     {
       "id": "cosmic-bfv",
@@ -75,7 +77,9 @@
         "https://bloxfruitsvalues.com/values/limiteds/celebration-bomb",
         "https://bloxfruitsvalues.com/values/fruits/rocket"
       ],
-      "requestIntervalSeconds": 1
+      "requestIntervalSeconds": 1,
+      "enabled": false,
+      "disabledReason": "2026-12-26: migrated Gameful terms restrict systematic value-list reuse; source excluded."
     },
     {
       "id": "vvx-bf",
@@ -87,9 +91,11 @@
       "listId": "faed5cc6-be8d-4114-aef3-344dcc879783",
       "minimumPrices": 70,
       "allowVvxPublic": true,
-      "reviewedTermsHash": "eb169843fe7fe6a48510d20d575c8a44b99655a2377dedf1d2e0ac2df5ce92af",
-      "reviewedAt": "2026-11-06",
-      "reviewResult": "User explicitly requested VVX reinstatement. Public numeric fields only, source attributed, robots and terms checked. No claim that attribution or averaging grants a republication license."
+      "reviewedTermsHash": "af07b97263889f14b39f1ae98bb7b13ad628e4ddb1320120566f09d401fd85e5",
+      "reviewedAt": "2026-12-26",
+      "reviewResult": "User explicitly requested VVX reinstatement. Public numeric fields only, source attributed, robots and terms checked. No claim that attribution or averaging grants a republication license.",
+      "termsStart": "These terms govern your use of Vaulted Values X (VVX)",
+      "termsEnd": "Changes remain subject to any notice, consent and other requirements of applicable law."
     }
   ]
 }
