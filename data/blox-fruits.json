@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "valueUnit": "거래가치",
   "demandMax": 10,
   "source": "공개 출처 숫자 참고 · 비교 평균/단일 출처/VVX 참고값 구분 · 실거래 완료가 아님",
@@ -30,9 +30,8 @@
       "valueStatus": "insufficient",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": null,
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "rabid-dogblade",
@@ -46,9 +45,8 @@
       "valueStatus": "insufficient",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": null,
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "doghouse-frame-break",
@@ -62,9 +60,8 @@
       "valueStatus": "insufficient",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": null,
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "vibe-frame-break",
@@ -78,9 +75,8 @@
       "valueStatus": "insufficient",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": null,
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "galaxy-empyrean-kitsune",
@@ -94,9 +90,8 @@
       "valueStatus": "insufficient",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": null,
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "crimson-kitsune",
@@ -115,13 +110,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 8550000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "parrot",
@@ -135,9 +130,8 @@
       "valueStatus": "insufficient",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": null,
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "ember-west-dragon",
@@ -151,9 +145,8 @@
       "valueStatus": "insufficient",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": null,
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "permanent-dragon-token",
@@ -172,13 +165,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 9000000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "meme-meme",
@@ -197,13 +190,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 6250000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "east-dragon-perm",
@@ -222,13 +215,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 6000000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "west-dragon-perm",
@@ -247,13 +240,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 6120000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "kitsune-perm",
@@ -272,13 +265,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 4650000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "control-perm",
@@ -297,13 +290,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 4650000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "purple-lightning",
@@ -322,13 +315,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 6150000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "magnet-perm",
@@ -347,13 +340,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 3950000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "tiger-perm",
@@ -372,13 +365,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 3100000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "yeti-perm",
@@ -397,13 +390,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 3250000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "fruit-notifier",
@@ -422,20 +415,20 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 2800000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "west-dragon",
       "name": "West Dragon",
       "category": "열매",
       "rarity": "Mythic",
-      "value": 3140000000,
+      "value": 3450000000,
       "trend": "stable",
       "image": "images/blox-fruits/west-dragon.webp",
       "note": "단일 출처 표기값 참고 · 비교 평균 아님",
@@ -446,14 +439,14 @@
           "id": "bfv-gg",
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
-          "value": 3140000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "value": 3450000000,
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "spirit-perm",
@@ -472,13 +465,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 2450000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "super-spirit-pain",
@@ -497,13 +490,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 3450000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "gas-perm",
@@ -522,13 +515,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 2400000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "dragon-token",
@@ -547,13 +540,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 5000000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "venom-perm",
@@ -572,13 +565,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 4000000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "east-dragon",
@@ -597,13 +590,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 2640000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "shadow-perm",
@@ -622,13 +615,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 2300000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "dough-perm",
@@ -647,13 +640,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 2250000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "t-rex-perm",
@@ -672,13 +665,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 2200000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "mammoth-perm",
@@ -697,13 +690,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 2200000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "divine-portal",
@@ -722,13 +715,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 2300000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "arcsteel-magnet",
@@ -747,13 +740,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 3210000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "gravity-perm",
@@ -772,13 +765,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 2100000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "blizzard-perm",
@@ -797,13 +790,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 2050000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "pain-perm",
@@ -822,13 +815,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 2000000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "lightning-perm",
@@ -847,13 +840,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 1950000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "red-lightning",
@@ -872,13 +865,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 2050000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "portal-perm",
@@ -897,13 +890,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 1800000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "phoenix-perm",
@@ -922,13 +915,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 1800000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "sound-perm",
@@ -947,13 +940,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 1650000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "dog-blade",
@@ -972,13 +965,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 2100000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "spider-perm",
@@ -997,13 +990,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 1500000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "creation-perm",
@@ -1022,13 +1015,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 1450000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "runic-fiend",
@@ -1042,9 +1035,8 @@
       "valueStatus": "insufficient",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": null,
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": null
     },
     {
       "id": "buddha-perm",
@@ -1063,13 +1055,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 1350000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "love-perm",
@@ -1088,13 +1080,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 1350000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "mythical-scrolls",
@@ -1113,13 +1105,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 1180000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "quake-perm",
@@ -1138,13 +1130,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 1100000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "werewolf",
@@ -1163,13 +1155,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 1250000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "fiend-yeti",
@@ -1188,13 +1180,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 1250000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "magma-perm",
@@ -1213,13 +1205,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 850000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "dark-blade",
@@ -1238,13 +1230,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 825000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "ghost-perm",
@@ -1263,13 +1255,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 800000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "rubber-perm",
@@ -1288,13 +1280,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 715000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "light-perm",
@@ -1313,13 +1305,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 690000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "diamond-perm",
@@ -1338,13 +1330,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 560000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "celestial-pain",
@@ -1363,13 +1355,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 900000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "eagle-perm",
@@ -1388,13 +1380,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 530000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "dark-perm",
@@ -1413,13 +1405,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 500000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "sadness-pain",
@@ -1438,13 +1430,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 680000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "sand-perm",
@@ -1463,13 +1455,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 410000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "legendary-scrolls",
@@ -1488,13 +1480,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 480000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "ice-perm",
@@ -1513,13 +1505,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 350000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "kitsune",
@@ -1538,13 +1530,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 510000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "azura-bomb",
@@ -1563,13 +1555,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 480000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "frustration-pain",
@@ -1588,13 +1580,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 380000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "nuclear-bomb",
@@ -1613,13 +1605,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 470000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "thermite-bomb",
@@ -1638,13 +1630,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 365000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "magnet",
@@ -1663,13 +1655,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 340000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "flame-perm",
@@ -1688,20 +1680,20 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 230000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "starlight-gravity",
       "name": "Starlight Gravity",
       "category": "한정 아이템",
       "rarity": "Limited",
-      "value": 390000000,
+      "value": 480000000,
       "trend": "stable",
       "image": "images/blox-fruits/starlight-gravity.webp",
       "note": "단일 출처 표기값 참고 · 비교 평균 아님",
@@ -1712,14 +1704,14 @@
           "id": "bfv-gg",
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
-          "value": 390000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "value": 480000000,
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "2x-money",
@@ -1738,13 +1730,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 300000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "2x-mastery",
@@ -1763,13 +1755,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 300000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "eagle-matrix",
@@ -1788,13 +1780,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 465000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "1-fruit-storage",
@@ -1813,13 +1805,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 270000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "green-lightning",
@@ -1838,13 +1830,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 360000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "rose-quartz-diamond",
@@ -1863,13 +1855,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 160000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "2x-boss-drops",
@@ -1888,13 +1880,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 180000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "fast-boats",
@@ -1913,13 +1905,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 180000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "eagle-requiem",
@@ -1938,13 +1930,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 55000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "emerald-diamond",
@@ -1963,13 +1955,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 140000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "yellow-lightning",
@@ -1988,13 +1980,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 330000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "spike-perm",
@@ -2013,13 +2005,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 120000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "ruby-diamond",
@@ -2038,13 +2030,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 100000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "control",
@@ -2063,13 +2055,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 90000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "torment-pain",
@@ -2088,13 +2080,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 80000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "smoke-perm",
@@ -2113,13 +2105,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 75000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "tiger",
@@ -2138,13 +2130,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 80000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "yeti",
@@ -2163,13 +2155,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 70000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "bomb-perm",
@@ -2188,13 +2180,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 60000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "gas",
@@ -2213,13 +2205,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 60000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "spring-perm",
@@ -2238,13 +2230,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 45000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "dough",
@@ -2263,13 +2255,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 30000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "venom",
@@ -2288,13 +2280,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 120000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "lightning",
@@ -2313,13 +2305,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 20000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "scarlet-ghost",
@@ -2338,13 +2330,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 20000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "t-rex",
@@ -2363,13 +2355,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 20000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "eagle-glacier",
@@ -2388,13 +2380,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 23700000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "blade-perm",
@@ -2413,13 +2405,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 20000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "spin-perm",
@@ -2438,13 +2430,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 15000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "topaz-diamond",
@@ -2463,13 +2455,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 12500000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "pain",
@@ -2488,13 +2480,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 10000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "gravity",
@@ -2513,13 +2505,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 10000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "mammoth",
@@ -2538,13 +2530,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 10000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "spirit",
@@ -2563,13 +2555,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 10000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "portal",
@@ -2588,13 +2580,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 10000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "buddha",
@@ -2613,13 +2605,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 10000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "celebration-bomb",
@@ -2638,13 +2630,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 10000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "lime-blade",
@@ -2663,13 +2655,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 10000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "rocket-perm",
@@ -2688,13 +2680,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 10000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "shadow",
@@ -2713,13 +2705,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 6500000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "blizzard",
@@ -2738,13 +2730,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 5000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "phoenix",
@@ -2763,13 +2755,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 2750000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "creation",
@@ -2788,13 +2780,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 2000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "sound",
@@ -2813,13 +2805,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 2500000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "spider",
@@ -2838,13 +2830,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 1500000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "love",
@@ -2863,13 +2855,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 1500000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "magma",
@@ -2888,13 +2880,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 1150000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "quake",
@@ -2913,13 +2905,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 1000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "diamond",
@@ -2938,13 +2930,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 1000000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "light",
@@ -2963,13 +2955,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 800000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "ghost",
@@ -2988,13 +2980,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 800000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "eagle",
@@ -3013,13 +3005,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 800000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "rubber",
@@ -3038,13 +3030,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 700000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "ice",
@@ -3063,13 +3055,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 550000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "sand",
@@ -3088,13 +3080,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 420000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "dark",
@@ -3113,13 +3105,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 400000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "flame",
@@ -3138,13 +3130,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 250000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "spike",
@@ -3163,13 +3155,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 180000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "smoke",
@@ -3188,13 +3180,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 100000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "bomb",
@@ -3213,13 +3205,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 80000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "spring",
@@ -3238,13 +3230,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 60000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "blade",
@@ -3263,13 +3255,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 50000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "spin",
@@ -3288,13 +3280,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 7500,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     },
     {
       "id": "rocket",
@@ -3313,13 +3305,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 5000,
-          "observedAt": "2026-12-30T15:53:06+09:00",
+          "observedAt": "2026-12-31T08:39:58+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
-      "priceValidUntil": "2027-01-06T15:53:06+09:00",
-      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
+      "priceReviewedAt": "2026-12-31T08:39:58+09:00",
+      "priceValidUntil": "2027-01-07T08:39:58+09:00",
+      "valueUpdatedAt": "2026-12-31T08:39:58+09:00"
     }
   ],
   "pricingMode": "comparison",
@@ -3330,7 +3322,7 @@
     "refreshHours": 6
   },
   "priceReview": {
-    "checkedAt": "2026-12-30T15:53:06+09:00",
+    "checkedAt": "2026-12-31T08:39:58+09:00",
     "method": "public-html",
     "priced": 127,
     "ranges": 0,
