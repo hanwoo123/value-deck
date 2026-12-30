@@ -23,136 +23,91 @@
       "name": "Eclipse",
       "category": "한정 아이템",
       "rarity": "Limited",
-      "value": 54000000000,
+      "value": null,
       "trend": "stable",
       "image": "images/blox-fruits/eclipse.webp",
-      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
-      "valueStatus": "single",
+      "note": "비교 자료 부족",
+      "valueStatus": "insufficient",
       "valueBasis": "public-comparison-v1",
-      "priceQuotes": [
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 54000000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        }
-      ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceQuotes": [],
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": null,
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "rabid-dogblade",
       "name": "Rabid DogBlade",
       "category": "한정 아이템",
       "rarity": "Limited",
-      "value": 29340000000,
+      "value": null,
       "trend": "stable",
       "image": "images/blox-fruits/rabid-dogblade.webp",
-      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
-      "valueStatus": "single",
+      "note": "비교 자료 부족",
+      "valueStatus": "insufficient",
       "valueBasis": "public-comparison-v1",
-      "priceQuotes": [
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 29340000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        }
-      ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceQuotes": [],
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": null,
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "doghouse-frame-break",
       "name": "Doghouse (Frame Break)",
       "category": "한정 아이템",
       "rarity": "Limited",
-      "value": 13960000000,
+      "value": null,
       "trend": "stable",
       "image": "",
-      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
-      "valueStatus": "single",
+      "note": "비교 자료 부족",
+      "valueStatus": "insufficient",
       "valueBasis": "public-comparison-v1",
-      "priceQuotes": [
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 13960000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        }
-      ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceQuotes": [],
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": null,
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "vibe-frame-break",
       "name": "Vibe (Frame Break)",
       "category": "한정 아이템",
       "rarity": "Limited",
-      "value": 13310000000,
+      "value": null,
       "trend": "stable",
       "image": "",
-      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
-      "valueStatus": "single",
+      "note": "비교 자료 부족",
+      "valueStatus": "insufficient",
       "valueBasis": "public-comparison-v1",
-      "priceQuotes": [
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 13310000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        }
-      ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceQuotes": [],
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": null,
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "galaxy-empyrean-kitsune",
       "name": "Galaxy Empyrean Kitsune",
       "category": "한정 아이템",
       "rarity": "Limited",
-      "value": 12330000000,
+      "value": null,
       "trend": "stable",
       "image": "images/blox-fruits/galaxy-empyrean-kitsune.webp",
-      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
-      "valueStatus": "single",
+      "note": "비교 자료 부족",
+      "valueStatus": "insufficient",
       "valueBasis": "public-comparison-v1",
-      "priceQuotes": [
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 12330000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        }
-      ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceQuotes": [],
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": null,
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "crimson-kitsune",
       "name": "Crimson Kitsune",
       "category": "한정 아이템",
       "rarity": "Limited",
-      "value": 9190000000,
+      "value": 8550000000,
       "trend": "stable",
       "image": "images/blox-fruits/crimson-kitsune.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 8,550,000,000~9,830,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -160,71 +115,45 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 8550000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 9830000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "parrot",
       "name": "Parrot",
       "category": "한정 아이템",
       "rarity": "Limited",
-      "value": 8100000000,
+      "value": null,
       "trend": "stable",
       "image": "images/blox-fruits/parrot.webp",
-      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
-      "valueStatus": "single",
+      "note": "비교 자료 부족",
+      "valueStatus": "insufficient",
       "valueBasis": "public-comparison-v1",
-      "priceQuotes": [
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 8100000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        }
-      ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceQuotes": [],
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": null,
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "ember-west-dragon",
       "name": "Ember West Dragon",
       "category": "한정 아이템",
       "rarity": "Limited",
-      "value": 9150000000,
+      "value": null,
       "trend": "stable",
       "image": "images/blox-fruits/ember-west-dragon.webp",
-      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
-      "valueStatus": "single",
+      "note": "비교 자료 부족",
+      "valueStatus": "insufficient",
       "valueBasis": "public-comparison-v1",
-      "priceQuotes": [
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 9150000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        }
-      ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceQuotes": [],
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": null,
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "permanent-dragon-token",
@@ -243,24 +172,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 9000000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "meme-meme",
       "name": "Meme-Meme",
       "category": "한정 아이템",
       "rarity": "Limited",
-      "value": 6920000000,
+      "value": 6250000000,
       "trend": "stable",
       "image": "images/blox-fruits/meme-meme.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 6,250,000,000~7,590,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -268,32 +197,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 6250000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 7590000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "east-dragon-perm",
       "name": "East Dragon (영구)",
       "category": "영구 열매",
       "rarity": "Mythic",
-      "value": 6600000000,
+      "value": 6000000000,
       "trend": "stable",
       "image": "images/blox-fruits/east-dragon.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 6,000,000,000~7,200,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -301,32 +222,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 6000000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 7200000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "west-dragon-perm",
       "name": "West Dragon (영구)",
       "category": "영구 열매",
       "rarity": "Mythic",
-      "value": 6660000000,
+      "value": 6120000000,
       "trend": "stable",
       "image": "images/blox-fruits/west-dragon.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 6,120,000,000~7,200,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -334,32 +247,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 6120000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 7200000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "kitsune-perm",
       "name": "Kitsune (영구)",
       "category": "영구 열매",
       "rarity": "Mythic",
-      "value": 5010000000,
+      "value": 4650000000,
       "trend": "stable",
       "image": "images/blox-fruits/kitsune.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 4,650,000,000~5,370,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -367,32 +272,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 4650000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 5370000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "control-perm",
       "name": "Control (영구)",
       "category": "영구 열매",
       "rarity": "Mythic",
-      "value": 5010000000,
+      "value": 4650000000,
       "trend": "stable",
       "image": "images/blox-fruits/control.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 4,650,000,000~5,370,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -400,32 +297,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 4650000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 5370000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "purple-lightning",
       "name": "Purple Lightning",
       "category": "한정 아이템",
       "rarity": "Limited",
-      "value": 6540000000,
+      "value": 6150000000,
       "trend": "stable",
       "image": "images/blox-fruits/purple-lightning.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 6,150,000,000~6,930,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -433,32 +322,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 6150000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 6930000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "magnet-perm",
       "name": "Magnet (영구)",
       "category": "영구 열매",
       "rarity": "Mythic",
-      "value": 4015000000,
+      "value": 3950000000,
       "trend": "stable",
       "image": "images/blox-fruits/magnet.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 3,950,000,000~4,080,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -466,32 +347,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 3950000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 4080000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "tiger-perm",
       "name": "Tiger (영구)",
       "category": "영구 열매",
       "rarity": "Mythic",
-      "value": 3365000000,
+      "value": 3100000000,
       "trend": "stable",
       "image": "images/blox-fruits/tiger.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 3,100,000,000~3,630,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -499,32 +372,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 3100000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 3630000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "yeti-perm",
       "name": "Yeti (영구)",
       "category": "영구 열매",
       "rarity": "Mythic",
-      "value": 3440000000,
+      "value": 3250000000,
       "trend": "stable",
       "image": "images/blox-fruits/yeti.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 3,250,000,000~3,630,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -532,32 +397,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 3250000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 3630000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "fruit-notifier",
       "name": "Fruit Notifier",
       "category": "게임패스",
       "rarity": "",
-      "value": 2990000000,
+      "value": 2800000000,
       "trend": "stable",
       "image": "images/blox-fruits/fruit-notifier.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 2,800,000,000~3,180,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -565,32 +422,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 2800000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 3180000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "west-dragon",
       "name": "West Dragon",
       "category": "열매",
       "rarity": "Mythic",
-      "value": 3415000000,
+      "value": 3140000000,
       "trend": "stable",
       "image": "images/blox-fruits/west-dragon.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 3,140,000,000~3,690,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -598,32 +447,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 3140000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 3690000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "spirit-perm",
       "name": "Spirit (영구)",
       "category": "영구 열매",
       "rarity": "Mythic",
-      "value": 2755000000,
+      "value": 2450000000,
       "trend": "stable",
       "image": "images/blox-fruits/spirit.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 2,450,000,000~3,060,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -631,32 +472,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 2450000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 3060000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "super-spirit-pain",
       "name": "Super Spirit Pain",
       "category": "한정 아이템",
       "rarity": "Limited",
-      "value": 3580000000,
+      "value": 3450000000,
       "trend": "stable",
       "image": "images/blox-fruits/super-spirit-pain.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 3,450,000,000~3,710,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -664,32 +497,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 3450000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 3710000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "gas-perm",
       "name": "Gas (영구)",
       "category": "영구 열매",
       "rarity": "Mythic",
-      "value": 2700000000,
+      "value": 2400000000,
       "trend": "stable",
       "image": "images/blox-fruits/gas.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 2,400,000,000~3,000,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -697,21 +522,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 2400000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 3000000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "dragon-token",
@@ -730,24 +547,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 5000000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "venom-perm",
       "name": "Venom (영구)",
       "category": "영구 열매",
       "rarity": "Mythic",
-      "value": 4100000000,
+      "value": 4000000000,
       "trend": "stable",
       "image": "images/blox-fruits/venom.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 4,000,000,000~4,200,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -755,32 +572,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 4000000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 4200000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "east-dragon",
       "name": "East Dragon",
       "category": "열매",
       "rarity": "Mythic",
-      "value": 2850000000,
+      "value": 2640000000,
       "trend": "stable",
       "image": "images/blox-fruits/east-dragon.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 2,640,000,000~3,060,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -788,32 +597,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 2640000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 3060000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "shadow-perm",
       "name": "Shadow (영구)",
       "category": "영구 열매",
       "rarity": "Mythic",
-      "value": 2605000000,
+      "value": 2300000000,
       "trend": "stable",
       "image": "images/blox-fruits/shadow.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 2,300,000,000~2,910,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -821,32 +622,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 2300000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 2910000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "dough-perm",
       "name": "Dough (영구)",
       "category": "영구 열매",
       "rarity": "Mythic",
-      "value": 2565000000,
+      "value": 2250000000,
       "trend": "stable",
       "image": "images/blox-fruits/dough.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 2,250,000,000~2,880,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -854,32 +647,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 2250000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 2880000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "t-rex-perm",
       "name": "T-Rex (영구)",
       "category": "영구 열매",
       "rarity": "Mythic",
-      "value": 2465000000,
+      "value": 2200000000,
       "trend": "stable",
       "image": "images/blox-fruits/t-rex.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 2,200,000,000~2,730,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -887,32 +672,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 2200000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 2730000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "mammoth-perm",
       "name": "Mammoth (영구)",
       "category": "영구 열매",
       "rarity": "Mythic",
-      "value": 2465000000,
+      "value": 2200000000,
       "trend": "stable",
       "image": "images/blox-fruits/mammoth.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 2,200,000,000~2,730,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -920,32 +697,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 2200000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 2730000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "divine-portal",
       "name": "Divine Portal",
       "category": "한정 아이템",
       "rarity": "Limited",
-      "value": 2500000000,
+      "value": 2300000000,
       "trend": "stable",
       "image": "images/blox-fruits/divine-portal.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 2,300,000,000~2,700,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -953,32 +722,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 2300000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 2700000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "arcsteel-magnet",
       "name": "Arcsteel Magnet",
       "category": "한정 아이템",
       "rarity": "Limited",
-      "value": 3345000000,
+      "value": 3210000000,
       "trend": "stable",
       "image": "images/blox-fruits/arcsteel-magnet.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 3,210,000,000~3,480,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -986,32 +747,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 3210000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 3480000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "gravity-perm",
       "name": "Gravity (영구)",
       "category": "영구 열매",
       "rarity": "Mythic",
-      "value": 2385000000,
+      "value": 2100000000,
       "trend": "stable",
       "image": "images/blox-fruits/gravity.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 2,100,000,000~2,670,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -1019,32 +772,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 2100000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 2670000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "blizzard-perm",
       "name": "Blizzard (영구)",
       "category": "영구 열매",
       "rarity": "Legendary",
-      "value": 2025000000,
+      "value": 2050000000,
       "trend": "stable",
       "image": "images/blox-fruits/blizzard.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 2,000,000,000~2,050,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -1052,21 +797,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 2050000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 2000000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "pain-perm",
@@ -1076,8 +813,8 @@
       "value": 2000000000,
       "trend": "stable",
       "image": "images/blox-fruits/pain.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 2,000,000,000~2,000,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -1085,32 +822,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 2000000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 2000000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "lightning-perm",
       "name": "Lightning (영구)",
       "category": "영구 열매",
       "rarity": "Legendary",
-      "value": 1890000000,
+      "value": 1950000000,
       "trend": "stable",
       "image": "images/blox-fruits/lightning.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 1,830,000,000~1,950,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -1118,32 +847,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 1950000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 1830000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "red-lightning",
       "name": "Red Lightning",
       "category": "한정 아이템",
       "rarity": "Limited",
-      "value": 2240000000,
+      "value": 2050000000,
       "trend": "stable",
       "image": "images/blox-fruits/red-lightning.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 2,050,000,000~2,430,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -1151,32 +872,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 2050000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 2430000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "portal-perm",
       "name": "Portal (영구)",
       "category": "영구 열매",
       "rarity": "Legendary",
-      "value": 1750000000,
+      "value": 1800000000,
       "trend": "stable",
       "image": "images/blox-fruits/portal.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 1,700,000,000~1,800,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -1184,32 +897,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 1800000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 1700000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "phoenix-perm",
       "name": "Phoenix (영구)",
       "category": "영구 열매",
       "rarity": "Legendary",
-      "value": 1775000000,
+      "value": 1800000000,
       "trend": "stable",
       "image": "images/blox-fruits/phoenix.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 1,750,000,000~1,800,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -1217,32 +922,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 1800000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 1750000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "sound-perm",
       "name": "Sound (영구)",
       "category": "영구 열매",
       "rarity": "Legendary",
-      "value": 1700000000,
+      "value": 1650000000,
       "trend": "stable",
       "image": "images/blox-fruits/sound.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 1,650,000,000~1,750,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -1250,32 +947,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 1650000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 1750000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "dog-blade",
       "name": "Dog Blade",
       "category": "한정 아이템",
       "rarity": "Limited",
-      "value": 2130000000,
+      "value": 2100000000,
       "trend": "stable",
       "image": "images/blox-fruits/dog-blade.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 2,100,000,000~2,160,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -1283,21 +972,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 2100000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 2160000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "spider-perm",
@@ -1307,8 +988,8 @@
       "value": 1500000000,
       "trend": "stable",
       "image": "images/blox-fruits/spider.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 1,500,000,000~1,500,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -1316,32 +997,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 1500000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 1500000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "creation-perm",
       "name": "Creation (영구)",
       "category": "영구 열매",
       "rarity": "Legendary",
-      "value": 1425000000,
+      "value": 1450000000,
       "trend": "stable",
       "image": "images/blox-fruits/creation.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 1,400,000,000~1,450,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -1349,57 +1022,40 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 1450000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 1400000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "runic-fiend",
       "name": "Runic Fiend",
       "category": "한정 아이템",
       "rarity": "Limited",
-      "value": 2610000000,
+      "value": null,
       "trend": "stable",
       "image": "",
-      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
-      "valueStatus": "single",
+      "note": "비교 자료 부족",
+      "valueStatus": "insufficient",
       "valueBasis": "public-comparison-v1",
-      "priceQuotes": [
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 2610000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        }
-      ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceQuotes": [],
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": null,
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "buddha-perm",
       "name": "Buddha (영구)",
       "category": "영구 열매",
       "rarity": "Legendary",
-      "value": 1325000000,
+      "value": 1350000000,
       "trend": "stable",
       "image": "images/blox-fruits/buddha.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 1,300,000,000~1,350,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -1407,32 +1063,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 1350000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 1300000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "love-perm",
       "name": "Love (영구)",
       "category": "영구 열매",
       "rarity": "Legendary",
-      "value": 1325000000,
+      "value": 1350000000,
       "trend": "stable",
       "image": "images/blox-fruits/love.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 1,300,000,000~1,350,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -1440,32 +1088,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 1350000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 1300000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "mythical-scrolls",
       "name": "Mythical Scrolls",
       "category": "게임패스",
       "rarity": "",
-      "value": 1250000000,
+      "value": 1180000000,
       "trend": "stable",
       "image": "images/blox-fruits/mythical-scrolls.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 1,180,000,000~1,320,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -1473,32 +1113,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 1180000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 1320000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "quake-perm",
       "name": "Quake (영구)",
       "category": "영구 열매",
       "rarity": "Legendary",
-      "value": 1090000000,
+      "value": 1100000000,
       "trend": "stable",
       "image": "images/blox-fruits/quake.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 1,080,000,000~1,100,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -1506,32 +1138,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 1100000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 1080000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "werewolf",
       "name": "Werewolf",
       "category": "한정 아이템",
       "rarity": "Limited",
-      "value": 1255000000,
+      "value": 1250000000,
       "trend": "stable",
       "image": "images/blox-fruits/werewolf.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 1,250,000,000~1,260,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -1539,32 +1163,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 1250000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 1260000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "fiend-yeti",
       "name": "Fiend Yeti",
       "category": "한정 아이템",
       "rarity": "Limited",
-      "value": 1255000000,
+      "value": 1250000000,
       "trend": "stable",
       "image": "images/blox-fruits/fiend-yeti.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 1,250,000,000~1,260,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -1572,32 +1188,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 1250000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 1260000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "magma-perm",
       "name": "Magma (영구)",
       "category": "영구 열매",
       "rarity": "Rare",
-      "value": 1075000000,
+      "value": 850000000,
       "trend": "stable",
       "image": "images/blox-fruits/magma.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 850,000,000~1,300,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -1605,32 +1213,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 850000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 1300000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "dark-blade",
       "name": "Dark Blade",
       "category": "게임패스",
       "rarity": "",
-      "value": 875000000,
+      "value": 825000000,
       "trend": "stable",
       "image": "images/blox-fruits/dark-blade.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 825,000,000~925,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -1638,32 +1238,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 825000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 925000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "ghost-perm",
       "name": "Ghost (영구)",
       "category": "영구 열매",
       "rarity": "Rare",
-      "value": 1000000000,
+      "value": 800000000,
       "trend": "stable",
       "image": "images/blox-fruits/ghost.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 800,000,000~1,200,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -1671,32 +1263,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 800000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 1200000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "rubber-perm",
       "name": "Rubber (영구)",
       "category": "영구 열매",
       "rarity": "Rare",
-      "value": 857500000,
+      "value": 715000000,
       "trend": "stable",
       "image": "images/blox-fruits/rubber.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 715,000,000~1,000,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -1704,32 +1288,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 715000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 1000000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "light-perm",
       "name": "Light (영구)",
       "category": "영구 열매",
       "rarity": "Rare",
-      "value": 825000000,
+      "value": 690000000,
       "trend": "stable",
       "image": "images/blox-fruits/light.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 690,000,000~960,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -1737,32 +1313,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 690000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 960000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "diamond-perm",
       "name": "Diamond (영구)",
       "category": "영구 열매",
       "rarity": "Uncommon",
-      "value": 700000000,
+      "value": 560000000,
       "trend": "stable",
       "image": "images/blox-fruits/diamond.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 560,000,000~840,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -1770,32 +1338,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 560000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 840000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "celestial-pain",
       "name": "Celestial Pain",
       "category": "한정 아이템",
       "rarity": "Limited",
-      "value": 1010000000,
+      "value": 900000000,
       "trend": "stable",
       "image": "images/blox-fruits/celestial-pain.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 900,000,000~1,120,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -1803,32 +1363,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 900000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 1120000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "eagle-perm",
       "name": "Eagle (영구)",
       "category": "영구 열매",
       "rarity": "Uncommon",
-      "value": 675000000,
+      "value": 530000000,
       "trend": "stable",
       "image": "images/blox-fruits/eagle.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 530,000,000~820,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -1836,32 +1388,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 530000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 820000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "dark-perm",
       "name": "Dark (영구)",
       "category": "영구 열매",
       "rarity": "Uncommon",
-      "value": 5800000000,
+      "value": 500000000,
       "trend": "stable",
       "image": "images/blox-fruits/dark.webp",
-      "note": "출처 간 차이 큼 · VVX 표기값 참고 (평균 아님)",
-      "valueStatus": "disputed-reference",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -1869,32 +1413,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 500000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 5800000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "sadness-pain",
       "name": "Sadness Pain",
       "category": "한정 아이템",
       "rarity": "Limited",
-      "value": 710000000,
+      "value": 680000000,
       "trend": "stable",
       "image": "images/blox-fruits/sadness-pain.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 680,000,000~740,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -1902,32 +1438,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 680000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 740000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "sand-perm",
       "name": "Sand (영구)",
       "category": "영구 열매",
       "rarity": "Uncommon",
-      "value": 460000000,
+      "value": 410000000,
       "trend": "stable",
       "image": "images/blox-fruits/sand.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 410,000,000~510,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -1935,32 +1463,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 410000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 510000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "legendary-scrolls",
       "name": "Legendary Scrolls",
       "category": "게임패스",
       "rarity": "",
-      "value": 510000000,
+      "value": 480000000,
       "trend": "stable",
       "image": "images/blox-fruits/legendary-scrolls.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 480,000,000~540,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -1968,32 +1488,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 480000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 540000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "ice-perm",
       "name": "Ice (영구)",
       "category": "영구 열매",
       "rarity": "Uncommon",
-      "value": 405000000,
+      "value": 350000000,
       "trend": "stable",
       "image": "images/blox-fruits/ice.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 350,000,000~460,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -2001,32 +1513,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 350000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 460000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "kitsune",
       "name": "Kitsune",
       "category": "열매",
       "rarity": "Mythic",
-      "value": 540000000,
+      "value": 510000000,
       "trend": "stable",
       "image": "images/blox-fruits/kitsune.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 510,000,000~570,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -2034,32 +1538,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 510000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 570000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "azura-bomb",
       "name": "Azura Bomb",
       "category": "한정 아이템",
       "rarity": "Limited",
-      "value": 515000000,
+      "value": 480000000,
       "trend": "stable",
       "image": "images/blox-fruits/azura-bomb.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 480,000,000~550,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -2067,32 +1563,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 480000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 550000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "frustration-pain",
       "name": "Frustration Pain",
       "category": "한정 아이템",
       "rarity": "Limited",
-      "value": 395000000,
+      "value": 380000000,
       "trend": "stable",
       "image": "images/blox-fruits/frustration-pain.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 380,000,000~410,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -2100,32 +1588,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 380000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 410000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "nuclear-bomb",
       "name": "Nuclear Bomb",
       "category": "한정 아이템",
       "rarity": "Limited",
-      "value": 495000000,
+      "value": 470000000,
       "trend": "stable",
       "image": "images/blox-fruits/nuclear-bomb.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 470,000,000~520,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -2133,32 +1613,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 470000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 520000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "thermite-bomb",
       "name": "Thermite Bomb",
       "category": "한정 아이템",
       "rarity": "Limited",
-      "value": 422500000,
+      "value": 365000000,
       "trend": "stable",
       "image": "images/blox-fruits/thermite-bomb.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 365,000,000~480,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -2166,32 +1638,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 365000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 480000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "magnet",
       "name": "Magnet",
       "category": "열매",
       "rarity": "Mythic",
-      "value": 360000000,
+      "value": 340000000,
       "trend": "stable",
       "image": "images/blox-fruits/magnet.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 340,000,000~380,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -2199,32 +1663,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 340000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 380000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "flame-perm",
       "name": "Flame (영구)",
       "category": "영구 열매",
       "rarity": "Uncommon",
-      "value": 285000000,
+      "value": 230000000,
       "trend": "stable",
       "image": "images/blox-fruits/flame.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 230,000,000~340,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -2232,32 +1688,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 230000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 340000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "starlight-gravity",
       "name": "Starlight Gravity",
       "category": "한정 아이템",
       "rarity": "Limited",
-      "value": 450000000,
+      "value": 390000000,
       "trend": "stable",
       "image": "images/blox-fruits/starlight-gravity.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 390,000,000~510,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -2265,32 +1713,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 390000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 510000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "2x-money",
       "name": "2x Money",
       "category": "게임패스",
       "rarity": "",
-      "value": 330000000,
+      "value": 300000000,
       "trend": "stable",
       "image": "images/blox-fruits/2x-money.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 300,000,000~360,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -2298,32 +1738,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 300000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 360000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "2x-mastery",
       "name": "2x Mastery",
       "category": "게임패스",
       "rarity": "",
-      "value": 330000000,
+      "value": 300000000,
       "trend": "stable",
       "image": "images/blox-fruits/2x-mastery.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 300,000,000~360,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -2331,32 +1763,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 300000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 360000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "eagle-matrix",
       "name": "Eagle Matrix",
       "category": "한정 아이템",
       "rarity": "Limited",
-      "value": 487500000,
+      "value": 465000000,
       "trend": "stable",
       "image": "images/blox-fruits/eagle-matrix.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 465,000,000~510,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -2364,32 +1788,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 465000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 510000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "1-fruit-storage",
       "name": "+1 Fruit Storage",
       "category": "게임패스",
       "rarity": "",
-      "value": 300000000,
+      "value": 270000000,
       "trend": "stable",
       "image": "images/blox-fruits/1-fruit-storage.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 270,000,000~330,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -2397,32 +1813,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 270000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 330000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "green-lightning",
       "name": "Green Lightning",
       "category": "한정 아이템",
       "rarity": "Limited",
-      "value": 280000000,
+      "value": 360000000,
       "trend": "stable",
       "image": "images/blox-fruits/green-lightning.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 200,000,000~360,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -2430,32 +1838,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 360000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 200000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "rose-quartz-diamond",
       "name": "Rose Quartz Diamond",
       "category": "한정 아이템",
       "rarity": "Limited",
-      "value": 175000000,
+      "value": 160000000,
       "trend": "stable",
       "image": "images/blox-fruits/rose-quartz-diamond.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 160,000,000~190,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -2463,21 +1863,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 160000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 190000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "2x-boss-drops",
@@ -2487,8 +1879,8 @@
       "value": 180000000,
       "trend": "stable",
       "image": "images/blox-fruits/2x-boss-drops.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 180,000,000~180,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -2496,21 +1888,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 180000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 180000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "fast-boats",
@@ -2520,8 +1904,8 @@
       "value": 180000000,
       "trend": "stable",
       "image": "images/blox-fruits/fast-boats.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 180,000,000~180,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -2529,32 +1913,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 180000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 180000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "eagle-requiem",
       "name": "Eagle Requiem",
       "category": "한정 아이템",
       "rarity": "Limited",
-      "value": 160000000,
+      "value": 55000000,
       "trend": "stable",
       "image": "images/blox-fruits/eagle-requiem.webp",
-      "note": "출처 간 차이 큼 · VVX 표기값 참고 (평균 아님)",
-      "valueStatus": "disputed-reference",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -2562,32 +1938,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 55000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 160000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "emerald-diamond",
       "name": "Emerald Diamond",
       "category": "한정 아이템",
       "rarity": "Limited",
-      "value": 145000000,
+      "value": 140000000,
       "trend": "stable",
       "image": "images/blox-fruits/emerald-diamond.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 140,000,000~150,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -2595,32 +1963,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 140000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 150000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "yellow-lightning",
       "name": "Yellow Lightning",
       "category": "한정 아이템",
       "rarity": "Limited",
-      "value": 120000000,
+      "value": 330000000,
       "trend": "stable",
       "image": "images/blox-fruits/yellow-lightning.webp",
-      "note": "출처 간 차이 큼 · VVX 표기값 참고 (평균 아님)",
-      "valueStatus": "disputed-reference",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -2628,32 +1988,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 330000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 120000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "spike-perm",
       "name": "Spike (영구)",
       "category": "영구 열매",
       "rarity": "Common",
-      "value": 130000000,
+      "value": 120000000,
       "trend": "stable",
       "image": "images/blox-fruits/spike.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 120,000,000~140,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -2661,32 +2013,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 120000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 140000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "ruby-diamond",
       "name": "Ruby Diamond",
       "category": "한정 아이템",
       "rarity": "Limited",
-      "value": 95000000,
+      "value": 100000000,
       "trend": "stable",
       "image": "images/blox-fruits/ruby-diamond.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 90,000,000~100,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -2694,21 +2038,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 100000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 90000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "control",
@@ -2718,8 +2054,8 @@
       "value": 90000000,
       "trend": "stable",
       "image": "images/blox-fruits/control.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 90,000,000~90,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -2727,21 +2063,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 90000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 90000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "torment-pain",
@@ -2751,8 +2079,8 @@
       "value": 80000000,
       "trend": "stable",
       "image": "images/blox-fruits/torment-pain.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 80,000,000~80,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -2760,32 +2088,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 80000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 80000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "smoke-perm",
       "name": "Smoke (영구)",
       "category": "영구 열매",
       "rarity": "Common",
-      "value": 97500000,
+      "value": 75000000,
       "trend": "stable",
       "image": "images/blox-fruits/smoke.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 75,000,000~120,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -2793,21 +2113,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 75000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 120000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "tiger",
@@ -2817,8 +2129,8 @@
       "value": 80000000,
       "trend": "stable",
       "image": "images/blox-fruits/tiger.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 80,000,000~80,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -2826,21 +2138,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 80000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 80000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "yeti",
@@ -2850,8 +2154,8 @@
       "value": 70000000,
       "trend": "stable",
       "image": "images/blox-fruits/yeti.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 70,000,000~70,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -2859,32 +2163,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 70000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 70000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "bomb-perm",
       "name": "Bomb (영구)",
       "category": "영구 열매",
       "rarity": "Common",
-      "value": 75000000,
+      "value": 60000000,
       "trend": "stable",
       "image": "images/blox-fruits/bomb.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 60,000,000~90,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -2892,21 +2188,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 60000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 90000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "gas",
@@ -2916,8 +2204,8 @@
       "value": 60000000,
       "trend": "stable",
       "image": "images/blox-fruits/gas.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 60,000,000~60,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -2925,32 +2213,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 60000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 60000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "spring-perm",
       "name": "Spring (영구)",
       "category": "영구 열매",
       "rarity": "Common",
-      "value": 52500000,
+      "value": 45000000,
       "trend": "stable",
       "image": "images/blox-fruits/spring.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 45,000,000~60,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -2958,21 +2238,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 45000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 60000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "dough",
@@ -2982,8 +2254,8 @@
       "value": 30000000,
       "trend": "stable",
       "image": "images/blox-fruits/dough.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 30,000,000~30,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -2991,32 +2263,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 30000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 30000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "venom",
       "name": "Venom",
       "category": "열매",
       "rarity": "Mythic",
-      "value": 115000000,
+      "value": 120000000,
       "trend": "stable",
       "image": "images/blox-fruits/venom.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 110,000,000~120,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -3024,21 +2288,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 120000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 110000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "lightning",
@@ -3057,24 +2313,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 20000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "scarlet-ghost",
       "name": "Scarlet Ghost",
       "category": "한정 아이템",
       "rarity": "Limited",
-      "value": 17500000,
+      "value": 20000000,
       "trend": "stable",
       "image": "images/blox-fruits/scarlet-ghost.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 15,000,000~20,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -3082,21 +2338,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 20000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 15000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "t-rex",
@@ -3106,8 +2354,8 @@
       "value": 20000000,
       "trend": "stable",
       "image": "images/blox-fruits/t-rex.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 20,000,000~20,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -3115,32 +2363,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 20000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 20000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "eagle-glacier",
       "name": "Eagle Glacier",
       "category": "한정 아이템",
       "rarity": "Limited",
-      "value": 21850000,
+      "value": 23700000,
       "trend": "stable",
       "image": "images/blox-fruits/eagle-glacier.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 20,000,000~23,700,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -3148,21 +2388,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 23700000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 20000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "blade-perm",
@@ -3172,8 +2404,8 @@
       "value": 20000000,
       "trend": "stable",
       "image": "images/blox-fruits/blade.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 20,000,000~20,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -3181,21 +2413,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 20000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 20000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "spin-perm",
@@ -3205,8 +2429,8 @@
       "value": 15000000,
       "trend": "stable",
       "image": "images/blox-fruits/spin.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 15,000,000~15,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -3214,32 +2438,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 15000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 15000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "topaz-diamond",
       "name": "Topaz Diamond",
       "category": "한정 아이템",
       "rarity": "Limited",
-      "value": 11250000,
+      "value": 12500000,
       "trend": "stable",
       "image": "images/blox-fruits/topaz-diamond.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 10,000,000~12,500,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -3247,21 +2463,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 12500000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 10000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "pain",
@@ -3271,8 +2479,8 @@
       "value": 10000000,
       "trend": "stable",
       "image": "images/blox-fruits/pain.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 10,000,000~10,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -3280,21 +2488,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 10000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 10000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "gravity",
@@ -3304,8 +2504,8 @@
       "value": 10000000,
       "trend": "stable",
       "image": "images/blox-fruits/gravity.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 10,000,000~10,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -3313,21 +2513,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 10000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 10000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "mammoth",
@@ -3337,8 +2529,8 @@
       "value": 10000000,
       "trend": "stable",
       "image": "images/blox-fruits/mammoth.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 10,000,000~10,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -3346,21 +2538,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 10000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 10000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "spirit",
@@ -3370,8 +2554,8 @@
       "value": 10000000,
       "trend": "stable",
       "image": "images/blox-fruits/spirit.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 10,000,000~10,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -3379,21 +2563,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 10000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 10000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "portal",
@@ -3403,8 +2579,8 @@
       "value": 10000000,
       "trend": "stable",
       "image": "images/blox-fruits/portal.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 10,000,000~10,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -3412,21 +2588,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 10000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 10000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "buddha",
@@ -3436,8 +2604,8 @@
       "value": 10000000,
       "trend": "stable",
       "image": "images/blox-fruits/buddha.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 10,000,000~10,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -3445,32 +2613,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 10000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 10000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "celebration-bomb",
       "name": "Celebration Bomb",
       "category": "한정 아이템",
       "rarity": "Limited",
-      "value": 7500000,
+      "value": 10000000,
       "trend": "stable",
       "image": "images/blox-fruits/celebration-bomb.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 5,000,000~10,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -3478,21 +2638,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 10000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 5000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "lime-blade",
@@ -3502,8 +2654,8 @@
       "value": 10000000,
       "trend": "stable",
       "image": "images/blox-fruits/lime-blade.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 10,000,000~10,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -3511,21 +2663,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 10000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 10000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "rocket-perm",
@@ -3535,8 +2679,8 @@
       "value": 10000000,
       "trend": "stable",
       "image": "images/blox-fruits/rocket.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 10,000,000~10,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -3544,32 +2688,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 10000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 10000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "shadow",
       "name": "Shadow",
       "category": "열매",
       "rarity": "Mythic",
-      "value": 7250000,
+      "value": 6500000,
       "trend": "stable",
       "image": "images/blox-fruits/shadow.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 6,500,000~8,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -3577,21 +2713,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 6500000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 8000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "blizzard",
@@ -3601,8 +2729,8 @@
       "value": 5000000,
       "trend": "stable",
       "image": "images/blox-fruits/blizzard.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 5,000,000~5,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -3610,21 +2738,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 5000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 5000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "phoenix",
@@ -3634,8 +2754,8 @@
       "value": 2750000,
       "trend": "stable",
       "image": "images/blox-fruits/phoenix.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 2,750,000~2,750,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -3643,32 +2763,24 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 2750000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 2750000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "creation",
       "name": "Creation",
       "category": "열매",
       "rarity": "Legendary",
-      "value": 2250000,
+      "value": 2000000,
       "trend": "stable",
       "image": "images/blox-fruits/creation.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 2,000,000~2,500,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -3676,21 +2788,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 2000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 2500000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "sound",
@@ -3700,8 +2804,8 @@
       "value": 2500000,
       "trend": "stable",
       "image": "images/blox-fruits/sound.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 2,500,000~2,500,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -3709,21 +2813,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 2500000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 2500000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "spider",
@@ -3733,8 +2829,8 @@
       "value": 1500000,
       "trend": "stable",
       "image": "images/blox-fruits/spider.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 1,500,000~1,500,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -3742,21 +2838,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 1500000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 1500000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "love",
@@ -3766,8 +2854,8 @@
       "value": 1500000,
       "trend": "stable",
       "image": "images/blox-fruits/love.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 1,500,000~1,500,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -3775,21 +2863,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 1500000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 1500000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "magma",
@@ -3799,8 +2879,8 @@
       "value": 1150000,
       "trend": "stable",
       "image": "images/blox-fruits/magma.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 1,150,000~1,150,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -3808,21 +2888,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 1150000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 1150000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "quake",
@@ -3832,8 +2904,8 @@
       "value": 1000000,
       "trend": "stable",
       "image": "images/blox-fruits/quake.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 1,000,000~1,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -3841,21 +2913,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 1000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 1000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "diamond",
@@ -3865,8 +2929,8 @@
       "value": 1000000,
       "trend": "stable",
       "image": "images/blox-fruits/diamond.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 1,000,000~1,000,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -3874,21 +2938,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 1000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 1000000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "light",
@@ -3898,8 +2954,8 @@
       "value": 800000,
       "trend": "stable",
       "image": "images/blox-fruits/light.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 800,000~800,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -3907,21 +2963,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 800000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 800000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "ghost",
@@ -3931,8 +2979,8 @@
       "value": 800000,
       "trend": "stable",
       "image": "images/blox-fruits/ghost.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 800,000~800,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -3940,21 +2988,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 800000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 800000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "eagle",
@@ -3964,8 +3004,8 @@
       "value": 800000,
       "trend": "stable",
       "image": "images/blox-fruits/eagle.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 800,000~800,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -3973,21 +3013,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 800000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 800000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "rubber",
@@ -3997,8 +3029,8 @@
       "value": 700000,
       "trend": "stable",
       "image": "images/blox-fruits/rubber.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 700,000~700,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -4006,21 +3038,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 700000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 700000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "ice",
@@ -4030,8 +3054,8 @@
       "value": 550000,
       "trend": "stable",
       "image": "images/blox-fruits/ice.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 550,000~550,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -4039,21 +3063,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 550000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 550000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "sand",
@@ -4063,8 +3079,8 @@
       "value": 420000,
       "trend": "stable",
       "image": "images/blox-fruits/sand.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 420,000~420,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -4072,21 +3088,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 420000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 420000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "dark",
@@ -4096,8 +3104,8 @@
       "value": 400000,
       "trend": "stable",
       "image": "images/blox-fruits/dark.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 400,000~400,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -4105,21 +3113,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 400000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 400000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "flame",
@@ -4129,8 +3129,8 @@
       "value": 250000,
       "trend": "stable",
       "image": "images/blox-fruits/flame.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 250,000~250,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -4138,21 +3138,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 250000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 250000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "spike",
@@ -4162,8 +3154,8 @@
       "value": 180000,
       "trend": "stable",
       "image": "images/blox-fruits/spike.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 180,000~180,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -4171,21 +3163,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 180000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 180000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "smoke",
@@ -4195,8 +3179,8 @@
       "value": 100000,
       "trend": "stable",
       "image": "images/blox-fruits/smoke.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 100,000~100,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -4204,21 +3188,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 100000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 100000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "bomb",
@@ -4228,8 +3204,8 @@
       "value": 80000,
       "trend": "stable",
       "image": "images/blox-fruits/bomb.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 80,000~80,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -4237,21 +3213,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 80000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 80000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "spring",
@@ -4261,8 +3229,8 @@
       "value": 60000,
       "trend": "stable",
       "image": "images/blox-fruits/spring.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 60,000~60,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -4270,21 +3238,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 60000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 60000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "blade",
@@ -4294,8 +3254,8 @@
       "value": 50000,
       "trend": "stable",
       "image": "images/blox-fruits/blade.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 50,000~50,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -4303,21 +3263,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 50000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 50000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "spin",
@@ -4327,8 +3279,8 @@
       "value": 7500,
       "trend": "stable",
       "image": "images/blox-fruits/spin.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 7,500~7,500",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -4336,21 +3288,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 7500,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 7500,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     },
     {
       "id": "rocket",
@@ -4360,8 +3304,8 @@
       "value": 5000,
       "trend": "stable",
       "image": "images/blox-fruits/rocket.webp",
-      "note": "2개 사이트 공개값 비교 · 범위 5,000~5,000",
-      "valueStatus": "comparison",
+      "note": "단일 출처 표기값 참고 · 비교 평균 아님",
+      "valueStatus": "single",
       "valueBasis": "public-comparison-v1",
       "priceQuotes": [
         {
@@ -4369,21 +3313,13 @@
           "name": "BloxFruitsValues.gg",
           "url": "https://bloxfruitsvalues.gg/values",
           "value": 5000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
-          "publishedAt": null
-        },
-        {
-          "id": "vvx-bf",
-          "name": "VVX 공개 가치표",
-          "url": "https://blox-fruits.vaultedvaluesx.com/value-list",
-          "value": 5000,
-          "observedAt": "2026-12-30T05:12:22+09:00",
+          "observedAt": "2026-12-30T15:53:06+09:00",
           "publishedAt": null
         }
       ],
-      "priceReviewedAt": "2026-12-30T05:12:22+09:00",
-      "priceValidUntil": "2027-01-06T05:12:22+09:00",
-      "valueUpdatedAt": "2026-12-30T05:12:22+09:00"
+      "priceReviewedAt": "2026-12-30T15:53:06+09:00",
+      "priceValidUntil": "2027-01-06T15:53:06+09:00",
+      "valueUpdatedAt": "2026-12-30T15:53:06+09:00"
     }
   ],
   "pricingMode": "comparison",
@@ -4394,10 +3330,10 @@
     "refreshHours": 6
   },
   "priceReview": {
-    "checkedAt": "2026-12-30T05:12:22+09:00",
+    "checkedAt": "2026-12-30T15:53:06+09:00",
     "method": "public-html",
-    "priced": 135,
+    "priced": 127,
     "ranges": 0,
-    "unpriced": 0
+    "unpriced": 8
   }
 }
